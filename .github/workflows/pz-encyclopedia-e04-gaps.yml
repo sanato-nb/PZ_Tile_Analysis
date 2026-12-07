@@ -1,0 +1,37 @@
+name: PZ encyclopedia E04 furniture gap inventory
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-e04-gaps.yml'
+      - 'encyclopedia/research/E04/audit_furniture_gaps.py'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            encyclopedia/research/D01/full_scan
+            encyclopedia/research/D04/results
+            encyclopedia/research/E01/results
+            encyclopedia/research/E02/results
+            encyclopedia/research/E03
+            encyclopedia/research/E04
+      - name: Audit source-linked furniture knowledge gaps
+        run: python encyclopedia/research/E04/audit_furniture_gaps.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-e04-furniture-gaps
+          path: encyclopedia/research/E04/results/
+      - name: Save on existing work branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/E04/results/
+          git commit -m "E04: record furniture evidence gaps and F02/F03 research leads"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
