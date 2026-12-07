@@ -1,0 +1,68 @@
+{
+  "unit": "E02",
+  "status": "CONDITIONAL_SOURCE_GROUP_AND_MAP_SYNTHESIS",
+  "source_ref": "f1f8fdce9824d3634037486def88fa59943a324e",
+  "catalog_candidates": 2197,
+  "held": 34,
+  "rw": 430,
+  "D03_keys_read": 62189,
+  "source_groups": 1382,
+  "variant_statuses": {
+    "UNRESOLVED_MULTIPLE_OR_UNSPECIFIED": 429,
+    "ONE_NAMED_FACING_SLOT_NO_GRID": 2029,
+    "UNIQUE_CONNECTED_GRID_CANDIDATE": 828,
+    "AMBIGUOUS_GRID_GROUP": 83
+  },
+  "candidate_counts": {
+    "candidate_named_group": 1746,
+    "candidate_all_keys_named": 1746,
+    "candidate_multiple_groups": 3,
+    "candidate_complete_grid": 384,
+    "candidate_map_matched_grid": 203
+  },
+  "shared_name_groups": 129,
+  "shared_name_candidate_ids": 698,
+  "shared_keyset_groups": 128,
+  "shared_keyset_candidate_ids": 501,
+  "shared_keyset_different_names": 65,
+  "map_cells": 14,
+  "map_layers": 469,
+  "archive_placement_rows": 23794,
+  "archive_distinct_tuples": 23396,
+  "archive_matched_distinct": 23396,
+  "archive_unmatched_distinct": 0,
+  "archive_ambiguous_distinct": 0,
+  "archive_matched_rows": 23794,
+  "grid_candidates": 828,
+  "grid_candidates_map_matched": 403,
+  "grid_candidates_no_unique_match": 425,
+  "new_certifications": 0,
+  "merged_candidate_ids": 0,
+  "exports": [
+    {
+      "file": "rosewood_placement_validation.jsonl.gz",
+      "rows": 23396,
+      "bytes": 179512,
+      "sha256": "26e2879d871d83ae3736670ce571a1375648068daf8bb895280d4022304195c7"
+    },
+    {
+      "file": "candidate_identity_links.jsonl.gz",
+      "rows": 2231,
+      "bytes": 146289,
+      "sha256": "637e592e6a72cb7148309afdd9d7be0f13dc6795314a628b52de7793e1b4187a"
+    },
+    {
+      "file": "rosewood_identity_links.jsonl.gz",
+      "rows": 430,
+      "bytes": 37409,
+      "sha256": "ee63a024be3dc2773ac37298034cb0175e5957ba2057ce699a6b8633ce3e92c5"
+    },
+    {
+      "file": "source_group_variants.jsonl.gz",
+      "rows": 1382,
+      "bytes": 213224,
+      "sha256": "4b8d7e2ce9465051e8cc7968141dbafb7eed892a4b97fbc2020a04cecd7fcf92"
+    }
+  ],
+  "limits": "Source-specific exact name and Facing grouping; grid candidate requires unique connected nonnegative positions, anchor, no mixed unpositioned slots. Map adjacency in 14 archive cells not engine identity; variant/group ambiguity, color/state meaning, physical geometry and actual identity adjudication remain. Name/key groups may be unrelated or overlap. Held preserved; no new visual review."
+}
