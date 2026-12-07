@@ -1,0 +1,135 @@
+{
+  "status": "SOURCE_ROWS_LINKED",
+  "archive_catalog_rows": 430,
+  "counts": {
+    "front_present": 430,
+    "other_view_present": 331,
+    "sprite_links": 2021,
+    "sprite_keys_equal_catalog": 430,
+    "placement_rows": 23794,
+    "name_overlap_candidates": 425,
+    "exact_keyset_candidates": 422,
+    "any_key_overlap": 430,
+    "any_name_match": 428
+  },
+  "distinct_tile_keys": 1979,
+  "distinct_image_paths_referenced": 2740,
+  "missing_image_references": [],
+  "other_view_statuses": {
+    "original_back_verified": 36,
+    "None": 99,
+    "reference_selected": 278,
+    "opposite_original_confirmed": 2,
+    "orientation_unconfirmed": 7,
+    "other_observed_direction_not_independent_back": 1,
+    "original_back_tiles_not_assembled": 2,
+    "other_front_facade_not_rear": 2,
+    "front_rear_directly_compared": 1,
+    "raw_opposite_tiles_only": 2
+  },
+  "placement_distinct_tuples": 23396,
+  "placement_map_counts": {
+    "30_44.tmx": 245,
+    "31_43.tmx": 654,
+    "31_44.tmx": 6141,
+    "31_45.tmx": 8274,
+    "31_47.tmx": 266,
+    "32_43.tmx": 454,
+    "32_44.tmx": 1570,
+    "32_45.tmx": 4027,
+    "32_46.tmx": 856,
+    "32_47.tmx": 178,
+    "33_45.tmx": 510,
+    "33_46.tmx": 361,
+    "31_46.tmx": 256,
+    "30_45.tmx": 2
+  },
+  "placement_rows_outside_original_eight_cells": 1562,
+  "examples": [
+    {
+      "rw_id": "RW-001",
+      "name": "Air conditioner",
+      "tile_count": 44,
+      "placement_rows": 453,
+      "front": "images/previews/RW-001/source_front.png",
+      "other_view_status": "original_back_verified",
+      "exact_keyset": [],
+      "name_and_key_overlap": [
+        "WIKI:PZW-0073"
+      ]
+    },
+    {
+      "rw_id": "RW-002",
+      "name": "Alluminum Lamp",
+      "tile_count": 6,
+      "placement_rows": 357,
+      "front": "images/previews/RW-002/source_front.png",
+      "other_view_status": null,
+      "exact_keyset": [
+        "SOURCE:FUR-6F14FC3931C40B71"
+      ],
+      "name_and_key_overlap": [
+        "SOURCE:FUR-6F14FC3931C40B71"
+      ]
+    },
+    {
+      "rw_id": "RW-003",
+      "name": "Antique Outdoor Lamp",
+      "tile_count": 4,
+      "placement_rows": 94,
+      "front": "images/previews/RW-003/source_front.png",
+      "other_view_status": "reference_selected",
+      "exact_keyset": [
+        "SOURCE:FUR-C59086D985C8D308"
+      ],
+      "name_and_key_overlap": [
+        "SOURCE:FUR-C59086D985C8D308"
+      ]
+    },
+    {
+      "rw_id": "RW-029",
+      "name": "Blue Bed",
+      "tile_count": 8,
+      "placement_rows": 34,
+      "front": "images/previews/RW-029/source_front.png",
+      "other_view_status": "reference_selected",
+      "exact_keyset": [
+        "WIKI:PZW-0118"
+      ],
+      "name_and_key_overlap": [
+        "WIKI:PZW-0118"
+      ]
+    },
+    {
+      "rw_id": "RW-144",
+      "name": "Green Dinner Chair",
+      "tile_count": 4,
+      "placement_rows": 279,
+      "front": "images/previews/RW-144/source_front.png",
+      "other_view_status": "reference_selected",
+      "exact_keyset": [
+        "WIKI:PZW-0150"
+      ],
+      "name_and_key_overlap": [
+        "WIKI:PZW-0150"
+      ]
+    },
+    {
+      "rw_id": "RW-386",
+      "name": "Washing Machine",
+      "tile_count": 4,
+      "placement_rows": 5,
+      "front": "images/previews/RW-386/source_front.png",
+      "other_view_status": "original_back_verified",
+      "exact_keyset": [
+        "WIKI:PZW-0062",
+        "WIKI:PZW-0103"
+      ],
+      "name_and_key_overlap": [
+        "WIKI:PZW-0062",
+        "WIKI:PZW-0103"
+      ]
+    }
+  ],
+  "limits": "Actual archive records, not independently revalidated placement or object counts; image bytes structurally checked in E01 first pass. Exact name/key overlaps are not identity certifications. The ZIP archive map scope differs from the 8-cell crosscheck."
+}
