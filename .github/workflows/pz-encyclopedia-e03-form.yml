@@ -1,0 +1,41 @@
+name: PZ encyclopedia E03 furniture form evidence
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-e03-form.yml'
+      - 'encyclopedia/research/E03/extract_furniture_form.py'
+      - 'encyclopedia/research/E03/direct_visual_cases.json'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /encyclopedia/research/D03/results/
+            /encyclopedia/research/D04/results/PNG_AUDIT.json
+            /encyclopedia/research/E01/results/
+            /encyclopedia/research/E02/results/
+            /encyclopedia/research/E03/
+            /Tiles/**/*.png
+      - name: Link evidence and measure original pixels
+        run: |
+          python -m pip install Pillow
+          python encyclopedia/research/E03/extract_furniture_form.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-e03-form-evidence
+          path: encyclopedia/research/E03/results/
+      - name: Save on existing work branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/E03/results/
+          git commit -m "E03: link historical form evidence and measure original image projections"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207

@@ -1,0 +1,318 @@
+{
+  "source_ref": "f1f8fdce9824d3634037486def88fa59943a324e",
+  "scope": "이번에 원본 PNG 전체를 실제 표시하여 해당 슬롯 육안 검토; 재질은 표현 인상, 상대비율은 정성 관찰, 가려진 내부/실제 치수 미확인.",
+  "entries": [
+    {
+      "id": "WIKI:PZW-0085",
+      "name": "White Sink",
+      "sheet": "fixtures_sinks_01",
+      "sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+      "ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "description": "밝은 회백색의 낮은 매립형 세면대. 타원에 가까운 내부 수조와 두꺼운 둥근 테두리, 뒤쪽 작은 수도꼭지와 양옆 조작부가 보임. 독립 받침대는 이 슬롯들에서 보이지 않음.",
+      "parts": [
+        {
+          "part_id": "basin",
+          "name": "수조",
+          "shape": "타원형에 가까운 오목한 그릇, 안쪽의 회색 음영",
+          "relative_proportion": "가구의 대부분을 차지",
+          "depicted_material": "백색 도기 인상; 실제 물성 미확인"
+        },
+        {
+          "part_id": "rim",
+          "name": "테두리",
+          "shape": "둥근 모서리의 넓고 낮은 테두리",
+          "relative_proportion": "수조 둘레, 수전보다 낮음",
+          "depicted_material": "밝은 회백색"
+        },
+        {
+          "part_id": "faucet",
+          "name": "수전",
+          "shape": "짧게 돌출된 굽은 형태",
+          "relative_proportion": "수조 폭에 비해 작음",
+          "depicted_material": "회색 금속 인상"
+        },
+        {
+          "part_id": "controls",
+          "name": "조작부",
+          "shape": "수전 좌우 작은 돌출부",
+          "relative_proportion": "수전보다 낮고 작음",
+          "depicted_material": "회색 금속 인상"
+        }
+      ],
+      "surface": "밝은 테두리, 어두운 안쪽 음영, 밑부분 검은 경계. 투영과 렌더 마스크를 실제 물체 표면으로 단정하지 않음.",
+      "path": "Tiles/2x/fixtures_sinks_01.png",
+      "crop_rects": [
+        {
+          "key": "fixtures_sinks_01/0",
+          "xywh": [
+            0,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/1",
+          "xywh": [
+            128,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/2",
+          "xywh": [
+            256,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/3",
+          "xywh": [
+            384,
+            0,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WIKI:PZW-0097",
+      "name": "White Toilet",
+      "sheet": "fixtures_bathroom_01",
+      "sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+      "ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "description": "뒤쪽 높은 직사각형 물탱크와 둥근 변기 볼, 아래쪽 굵은 받침 구조. 물탱크 상단 덮개 윤곽과 좌판 가장자리가 구분됨. 원본에 짙은 배경·마스크 형상이 함께 존재.",
+      "parts": [
+        {
+          "part_id": "tank",
+          "name": "물탱크",
+          "shape": "모서리가 완만한 직육면체, 상단 덮개 단차",
+          "relative_proportion": "볼 뒤에서 위로 크게 돌출",
+          "depicted_material": "백색 도기 인상"
+        },
+        {
+          "part_id": "bowl",
+          "name": "변기 볼",
+          "shape": "타원형 개구부와 곡면 외벽",
+          "relative_proportion": "탱크 앞쪽, 폭이 넓음",
+          "depicted_material": "회백색 도기 인상"
+        },
+        {
+          "part_id": "seat",
+          "name": "좌판 테두리",
+          "shape": "볼 상단의 둥근 고리형 윤곽",
+          "relative_proportion": "볼보다 얇음",
+          "depicted_material": "밝은 백색; 재질 미확인"
+        },
+        {
+          "part_id": "base",
+          "name": "하부 받침",
+          "shape": "아래로 좁아졌다 넓어지는 지지부",
+          "relative_proportion": "볼 아래의 낮은 굵은 부재",
+          "depicted_material": "회백색, 하부 갈색 흔적"
+        }
+      ],
+      "surface": "밝은 상단과 어두운 곡면 음영, 하단의 갈색 얼룩 표현. 배경 마스크와 바닥 그림자는 물리 부품으로 보지 않음.",
+      "path": "Tiles/2x/fixtures_bathroom_01.png",
+      "crop_rects": [
+        {
+          "key": "fixtures_bathroom_01/0",
+          "xywh": [
+            0,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/1",
+          "xywh": [
+            128,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/2",
+          "xywh": [
+            256,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/3",
+          "xywh": [
+            384,
+            0,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SOURCE:FUR-C59086D985C8D308",
+      "name": "Antique Outdoor Lamp",
+      "sheet": "lighting_outdoor_01",
+      "sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+      "ids": [
+        26,
+        27,
+        30,
+        31
+      ],
+      "description": "검은색 벽부형 소형 등기구. 위아래가 좁아지는 등불 외곽과 가로·세로 프레임, 벽면 쪽 짧은 지지구조가 보임.",
+      "parts": [
+        {
+          "part_id": "housing",
+          "name": "등불 외곽",
+          "shape": "세로로 긴 각진 등불, 상단 작은 돌출 캡",
+          "relative_proportion": "등기구 외형 대부분",
+          "depicted_material": "검은 금속 인상"
+        },
+        {
+          "part_id": "cage",
+          "name": "외곽 프레임",
+          "shape": "여러 가로대 및 세로대가 밝은 내부 면을 구획",
+          "relative_proportion": "등불 외곽에 붙은 얇은 선",
+          "depicted_material": "짙은 회색/검은색"
+        },
+        {
+          "part_id": "mount",
+          "name": "벽부 브래킷",
+          "shape": "등불 뒤쪽에서 꺾여 벽 방향으로 이어지는 짧은 부재",
+          "relative_proportion": "등불 본체보다 작고 가늘다",
+          "depicted_material": "검은 금속 인상"
+        },
+        {
+          "part_id": "inner",
+          "name": "내부 밝은 면",
+          "shape": "프레임 사이 밝은 회색 면",
+          "relative_proportion": "외곽 프레임 내부",
+          "depicted_material": "유리 가능성은 추론, 투명도·발광 미확인"
+        }
+      ],
+      "surface": "검은 윤곽과 작은 회색 하이라이트, 프레임 사이 명암 대비. 실제 점등 상태와 광택은 미확인.",
+      "path": "Tiles/2x/lighting_outdoor_01.png",
+      "crop_rects": [
+        {
+          "key": "lighting_outdoor_01/26",
+          "xywh": [
+            256,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/27",
+          "xywh": [
+            384,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/30",
+          "xywh": [
+            768,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/31",
+          "xywh": [
+            896,
+            768,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WIKI:PZW-0496",
+      "name": "Wooden Crate",
+      "sheet": "carpentry_01",
+      "sha": "00522be0a3a139412b0465186f8bc19b910c8e3c",
+      "ids": [
+        16,
+        19
+      ],
+      "description": "갈색 판재로 이루어진 상자. /16은 비교적 가지런한 상판과 밝은 회색 모서리 보강부, /19는 불균일한 거친 판재와 어두운 틈·보강 테두리가 보인다. 동일 가구 후보의 외형 차이이며 회전/제작 등급/상태 관계 미확정.",
+      "parts": [
+        {
+          "part_id": "top",
+          "name": "상판",
+          "shape": "여러 판재가 나란히 놓인 사각 상부",
+          "relative_proportion": "전체 폭 대부분; 두께는 옆판 높이보다 작음",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "sides",
+          "name": "옆판",
+          "shape": "수직 판재와 어두운 접합선",
+          "relative_proportion": "상자 높이 대부분",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "frame",
+          "name": "둘레 보강",
+          "shape": "각 모서리와 상하 가장자리의 두꺼운 직선 부재",
+          "relative_proportion": "판재보다 좁은 띠",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "corner",
+          "name": "모서리 보강 표현",
+          "shape": "/16 밝은 회색 모서리 조각, /19에서는 같은 밝은 조각이 뚜렷하지 않음",
+          "relative_proportion": "전체 상자 대비 작음",
+          "depicted_material": "/16 금속 인상; 실제 재료 미확인"
+        }
+      ],
+      "surface": "나뭇결을 연상시키는 방향성 선, 판재 사이 어두운 틈, /19의 거칠고 불균일한 색. 아래 검은 픽셀은 그림자/마스크 가능성.",
+      "path": "Tiles/2x/carpentry_01.png",
+      "crop_rects": [
+        {
+          "key": "carpentry_01/16",
+          "xywh": [
+            0,
+            512,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "carpentry_01/19",
+          "xywh": [
+            384,
+            512,
+            128,
+            256
+          ]
+        }
+      ]
+    }
+  ]
+}
