@@ -1,0 +1,39 @@
+name: PZ encyclopedia D03 tile knowledge synthesis
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-d03-synthesis.yml'
+      - 'encyclopedia/research/D03/synthesize_tile_knowledge.py'
+permissions:
+  contents: write
+jobs:
+  synthesize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /encyclopedia/research/D01/
+            /encyclopedia/research/D02/
+            /encyclopedia/research/D03/
+            /scripts/
+            /tiledef/
+            /Tiles/newtiledefinitions.tiles
+            /Tiles/tiledefinitions.tiles
+          sparse-checkout-cone-mode: false
+      - name: Extract raw attributes and link historical evidence
+        run: python encyclopedia/research/D03/synthesize_tile_knowledge.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-d03-tile-knowledge
+          path: encyclopedia/research/D03/results/
+      - name: Save evidence on existing work branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/D03/results/
+          git commit -m "D03: link historical tile knowledge and source-specific B42 properties"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
