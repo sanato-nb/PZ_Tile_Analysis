@@ -1,0 +1,42 @@
+name: PZ encyclopedia E01 furniture source extraction
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-e01-furniture.yml'
+      - 'encyclopedia/research/E01/extract_furniture_sources.py'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            analysis/current/v257
+            analysis/current/v258
+            analysis/furniture_b42/current
+            pzwiki_furniture/2026-11-03
+            rosewood_furniture/2026-11-03
+            scripts
+            encyclopedia/research/D01
+            encyclopedia/research/D04
+            encyclopedia/research/E01
+      - name: Restore read-only and extract furniture sources
+        run: |
+          python -m pip install Pillow
+          python encyclopedia/research/E01/extract_furniture_sources.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-e01-furniture-sources
+          path: encyclopedia/research/E01/results/
+      - name: Save on existing work branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/E01/results/
+          git commit -m "E01: preserve furniture sources and exact key crosswalk"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
