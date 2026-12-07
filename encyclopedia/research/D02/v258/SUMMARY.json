@@ -1,0 +1,55 @@
+{
+  "unit": "D02",
+  "status": "HISTORICAL_DB_EXTRACTED",
+  "source_ref": "f1f8fdce9824d3634037486def88fa59943a324e",
+  "database_sha256": "8c15b558f5477815efdac14bcfe10ec4ab1d9ca2d6e28c159e995c97e0a1dbe1",
+  "database_bytes": 188473344,
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "source_scope": "repository_main_plus_legacy_NOT_canonical",
+  "schema_objects": 282,
+  "physical_tables": 271,
+  "exported_tables": 249,
+  "exported_rows": 1018325,
+  "skipped_objects": 33,
+  "checks": {
+    "v255_latest_preferred_10042": 10042,
+    "v255_latest_held439": 439,
+    "v255_user68_manual_verdict": 68,
+    "v240_active_tile_master": 9587,
+    "v240_excluded_archive_455": 455,
+    "v257_source_slot": 103486,
+    "v257_source_property": 180083,
+    "v258_furniture": 2197,
+    "v258_storage_evidence": 1855,
+    "v258_held": 34
+  },
+  "join_status": {
+    "slot_found": 10003,
+    "not_found": 39
+  },
+  "join_nonempty_columns": {
+    "source_key": 10042,
+    "match_status": 10042,
+    "source_count": 10042,
+    "prop_count": 10042,
+    "custom_name": 3559,
+    "group_name": 2683,
+    "facing": 3076,
+    "sprite_grid_pos": 1206,
+    "container_type": 758,
+    "container_capacity": 520,
+    "material": 3062,
+    "material_type": 2222,
+    "solid": 0,
+    "official_mapping_certified": 10042,
+    "identity_certified": 10042
+  },
+  "join_file": {
+    "path": "v257_key_property_join.jsonl.gz",
+    "rows": 10042,
+    "sha256": "04404b57f637dc351bcdf15e07adde7fee02652fc86f07ed8bf087e3779c2a2d",
+    "bytes": 64706
+  },
+  "limits": "Original historical rows, repeated snapshots overlap; counts not unique identities. v257 properties come from two Tiles definitions only, not seven B42 definitions. No new visual interpretation, official certification, or engine precedence validation. v258 furniture tables inventoried for E only. Unselected tables require later targeted joins if relevant."
+}
