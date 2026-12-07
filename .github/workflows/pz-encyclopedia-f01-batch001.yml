@@ -1,0 +1,40 @@
+name: PZ encyclopedia F01 batch 001
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-f01-batch001.yml'
+      - 'encyclopedia/research/F01/batch_001_direct_observations.json'
+      - 'encyclopedia/research/F01/validate_batch_001.py'
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /encyclopedia/research/D01/full_scan/target_keys.csv
+            /encyclopedia/research/D03/results/
+            /encyclopedia/research/D04/results/
+            /encyclopedia/research/F01/
+            /Tiles/2x/industry_railroad_01.png
+            /Tiles/2x/d_plants_1.png
+            /Tiles/2x/fixtures_windows_curtains_01.png
+      - run: |
+          python -m pip install Pillow
+          python encyclopedia/research/F01/validate_batch_001.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-f01-batch001
+          path: encyclopedia/research/F01/results/batch_001/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/F01/results/batch_001/
+          git commit -m "F01: validate direct visual observations against original sources"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
