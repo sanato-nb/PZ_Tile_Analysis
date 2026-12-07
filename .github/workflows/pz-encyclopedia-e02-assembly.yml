@@ -1,0 +1,52 @@
+name: PZ encyclopedia E02 furniture identity and assembly
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-e02-assembly.yml'
+      - 'encyclopedia/research/E02/synthesize_furniture_assembly.py'
+permissions:
+  contents: write
+jobs:
+  synthesize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /encyclopedia/research/D01/map_file_inventory.json
+            /encyclopedia/research/D03/results/
+            /encyclopedia/research/E01/results/
+            /encyclopedia/research/E02/
+            /B4220.3_MapExport_256/tmx/30_44.tmx
+            /B4220.3_MapExport_256/tmx/31_43.tmx
+            /B4220.3_MapExport_256/tmx/31_44.tmx
+            /B4220.3_MapExport_256/tmx/31_45.tmx
+            /B4220.3_MapExport_256/tmx/31_47.tmx
+            /B4220.3_MapExport_256/tmx/32_43.tmx
+            /B4220.3_MapExport_256/tmx/32_44.tmx
+            /B4220.3_MapExport_256/tmx/32_45.tmx
+            /B4220.3_MapExport_256/tmx/32_46.tmx
+            /B4220.3_MapExport_256/tmx/32_47.tmx
+            /B4220.3_MapExport_256/tmx/33_45.tmx
+            /B4220.3_MapExport_256/tmx/33_46.tmx
+            /B4220.3_MapExport_256/tmx/31_46.tmx
+            /B4220.3_MapExport_256/tmx/30_45.tmx
+      - name: Compare source groups and original map placements
+        run: |
+          python -m pip install numpy
+          python encyclopedia/research/E02/synthesize_furniture_assembly.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-e02-assembly
+          path: encyclopedia/research/E02/results/
+      - name: Save on existing work branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/E02/results/
+          git commit -m "E02: link furniture source groups and validate original map assembly evidence"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
