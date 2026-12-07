@@ -1,0 +1,5563 @@
+{
+  "unit": "F01",
+  "batch": "F01-003",
+  "source_ref": "f1f8fdce9824d3634037486def88fa59943a324e",
+  "prior_head": "7108d2a364fd8bba1ce6064267427db8c970cda3",
+  "method": "Actual full PNG direct observation, per-slot notes, prior D04 grid audit and D01 placement row linkage; no generated images",
+  "entries": [
+    {
+      "source_key": "floors_interior_tilesandwood_01/20",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        512,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "실내 바닥 타일",
+      "visible_shape": "검정과 짙은 회색의 네 사각 면으로 나뉜 마름모",
+      "visible_colors": "검정·짙은 회색",
+      "depicted_material_candidate": "타일형 마감 인상",
+      "surface_expression": "큰 정사각 줄눈과 밝기 차",
+      "depicted_role": "실내 바닥 타일",
+      "prior_scope": "broad_visual_kind",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 160
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1886,
+        "map_count": 7,
+        "example_cell": "39_49.tmx",
+        "blob_sha": "17e64148fffd15ef97a9a879071768f618706687",
+        "x": 195,
+        "y": 185,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 7005
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/30",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        768,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "실내 바닥 타일",
+      "visible_shape": "짙은 회색과 검정의 네 사각 면이 교차하는 마름모",
+      "visible_colors": "검정·회색",
+      "depicted_material_candidate": "타일형 마감 인상",
+      "surface_expression": "큰 사각 분할선",
+      "depicted_role": "실내 바닥 타일",
+      "prior_scope": "broad_visual_kind",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 171
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 2849,
+        "map_count": 4,
+        "example_cell": "50_4.tmx",
+        "blob_sha": "207eabfebb66a28b4023b17c80e90c2b2201506c",
+        "x": 233,
+        "y": 180,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 7015
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/40",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        0,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "목재 바닥",
+      "visible_shape": "길이가 다른 좁은 판재를 엇갈려 배치한 마름모",
+      "visible_colors": "황갈색·짙은 갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "길이 방향 나뭇결 및 어두운 판재 접합선",
+      "depicted_role": "목재 바닥",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 182
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 9051,
+        "map_count": 144,
+        "example_cell": "25_34.tmx",
+        "blob_sha": "00595554446af6cc93918a4c12cc76046005c383",
+        "x": 213,
+        "y": 140,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 7025
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/56",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        0,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "파손 판재 잔해 후보",
+      "visible_shape": "작은 불규칙한 갈색 판 조각이 흩어져 있으며 마름모 바닥 전체가 아님",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "부러진 끝과 불규칙 윤곽",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 199
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "28_31.tmx",
+        "blob_sha": "449760ed7548ceb9834a4ffa27bf07f167820acf",
+        "x": 93,
+        "y": 249,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 27,
+        "raw_gid": 7041
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/58",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        256,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "파손 판재 잔해 후보",
+      "visible_shape": "밝은 황갈색 판 조각이 겹쳐진 낮은 덩어리",
+      "visible_colors": "황갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "겹친 각진 판재",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 201
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 6,
+        "map_count": 1,
+        "example_cell": "27_31.tmx",
+        "blob_sha": "8b08602f0737f4224189a60fd81d705991264ba2",
+        "x": 16,
+        "y": 145,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 7043
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/68",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        512,
+        2048,
+        128,
+        256
+      ],
+      "identity_candidate": "파손 판재 잔해 후보",
+      "visible_shape": "가는 갈색 파편이 여러 방향으로 흩어져 있음",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "불규칙한 가는 선",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 212
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 5,
+        "map_count": 2,
+        "example_cell": "28_31.tmx",
+        "blob_sha": "449760ed7548ceb9834a4ffa27bf07f167820acf",
+        "x": 93,
+        "y": 247,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 27,
+        "raw_gid": 7053
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/72",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        0,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "검정·갈색 불규칙 조각이 겹친 낮은 덩어리",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 실제 상태 미확정",
+      "surface_expression": "거친 각진 가장자리",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 217
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 2,
+        "example_cell": "28_33.tmx",
+        "blob_sha": "450fcda3cadcad76faccc5c3f0415c788887b96d",
+        "x": 90,
+        "y": 10,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 32,
+        "raw_gid": 7057
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/73",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        128,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "짙은 회색 덩어리와 작은 갈색 돌출 파편",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 미확정",
+      "surface_expression": "불균일 겹침",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 218
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 2,
+        "map_count": 1,
+        "example_cell": "11_35.tmx",
+        "blob_sha": "9985c6d96358c8497c23af399f5e456559618f50",
+        "x": 66,
+        "y": 159,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 13,
+        "raw_gid": 7058
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/75",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        384,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "검은 덩어리 위에 작은 갈색 조각이 돌출",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 미확정",
+      "surface_expression": "불규칙 윤곽",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 220
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 1,
+        "example_cell": "11_35.tmx",
+        "blob_sha": "9985c6d96358c8497c23af399f5e456559618f50",
+        "x": 100,
+        "y": 159,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 13,
+        "raw_gid": 7060
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/76",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        512,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "검은 판형 조각이 겹치고 짧은 갈색 끝이 보임",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 미확정",
+      "surface_expression": "각진 겹침",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 221
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "15_25.tmx",
+        "blob_sha": "77975b9e973ca52a718ae7a3b7a0e7a4835e3562",
+        "x": 208,
+        "y": 124,
+        "level": 4,
+        "layer": "FloorOverlay1",
+        "layer_index": 42,
+        "raw_gid": 7061
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/78",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        768,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "검은 덩어리의 가장자리로 가는 갈색 파편이 돌출",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 미확정",
+      "surface_expression": "거친 윤곽",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 223
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "28_31.tmx",
+        "blob_sha": "449760ed7548ceb9834a4ffa27bf07f167820acf",
+        "x": 118,
+        "y": 235,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 7,
+        "raw_gid": 7063
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "floors_interior_tilesandwood_01/84",
+      "source_png": "Tiles/2x/floors_interior_tilesandwood_01.png",
+      "source_blob_sha": "0bfef210940a72f40d76afb480178960733bba70",
+      "source_wh": [
+        1024,
+        4096
+      ],
+      "crop_xywh": [
+        512,
+        2560,
+        128,
+        256
+      ],
+      "identity_candidate": "검은 잔해 후보",
+      "visible_shape": "검은 긴 판형 조각과 갈색 판재 조각이 겹친 낮은 덩어리",
+      "visible_colors": "검정·갈색",
+      "depicted_material_candidate": "탄화물 또는 파손 판재 인상; 미확정",
+      "surface_expression": "직선 판재 및 파손 가장자리",
+      "depicted_role": "바닥 위 잔해 표현 후보; 정상 바닥 아님",
+      "prior_scope": "broad_visual_ambiguous",
+      "d03_locator": {
+        "shard": "tile_knowledge_08.jsonl.gz",
+        "line": 230
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 1,
+        "example_cell": "11_35.tmx",
+        "blob_sha": "9985c6d96358c8497c23af399f5e456559618f50",
+        "x": 77,
+        "y": 162,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 13,
+        "raw_gid": 7069
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/2",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        256,
+        0,
+        128,
+        256
+      ],
+      "identity_candidate": "차륜·차대형 분할 부품",
+      "visible_shape": "검은 낮은 사선 띠, 측면에 둥근 바퀴형 윤곽과 기계 디테일",
+      "visible_colors": "검정·짙은 회색",
+      "depicted_material_candidate": "금속 인상",
+      "surface_expression": "어두운 측면에 원형 및 길이 방향 선",
+      "depicted_role": "차륜·차대형 분할 부품",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1349
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 26,
+        "map_count": 8,
+        "example_cell": "24_20.tmx",
+        "blob_sha": "0bacbb291a330585de18f744705c0d1019200710",
+        "x": 245,
+        "y": 24,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 13,
+        "raw_gid": 9339
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/4",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        512,
+        0,
+        128,
+        256
+      ],
+      "identity_candidate": "차대형 모서리 조각",
+      "visible_shape": "검은 두 직선 띠가 모서리에서 만남",
+      "visible_colors": "검정·회색",
+      "depicted_material_candidate": "금속 인상",
+      "surface_expression": "상면의 얇은 밝은 경계",
+      "depicted_role": "차대형 모서리 조각",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1371
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 163,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9341
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/10",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        256,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 벽판 모서리",
+      "visible_shape": "적갈색 높은 판벽 두 면이 각을 이루고 세로 줄눈이 반복",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 판재 인상, 기재 미확정",
+      "surface_expression": "세로 줄눈과 상하 띠",
+      "depicted_role": "철도 시설 벽판 모서리",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1339
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 30,
+        "map_count": 14,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 176,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9347
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/12",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        512,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "세로 기둥과 경사진 화면상 상부 보; 넓은 벽판 없음",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "가는 밝은 테두리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1341
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 10,
+        "map_count": 6,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 180,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9349
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/13",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        640,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "오른쪽 세로 기둥과 왼쪽으로 뻗는 상부 보",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1342
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 10,
+        "map_count": 6,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 182,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9350
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/14",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        768,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "왼쪽 세로 기둥과 오른쪽으로 뻗는 상부 보",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1343
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 184,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9351
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/15",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        896,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "오른쪽 세로 기둥과 왼쪽으로 뻗는 상부 보",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1344
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 186,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9352
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/17",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        128,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "창문형 개구부 벽판",
+      "visible_shape": "적갈색 세로 판벽의 가운데 큰 사각 개구부",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 판재 인상",
+      "surface_expression": "세로 줄눈; 개구부 경계",
+      "depicted_role": "창문형 개구부 벽판",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1346
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 17,
+        "map_count": 7,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 190,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9354
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/19",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        384,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "출입구형 프레임",
+      "visible_shape": "두 세로 부재와 넓은 상부 판, 하부 넓은 빈 영역",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "도장 판재 인상",
+      "surface_expression": "세로 줄눈 및 테두리",
+      "depicted_role": "출입구형 프레임",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1348
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 27,
+        "map_count": 14,
+        "example_cell": "47_26.tmx",
+        "blob_sha": "12f1db4419c596653c9e0555c956f3109cd3e9a0",
+        "x": 167,
+        "y": 229,
+        "level": 0,
+        "layer": "FloorOverlay2",
+        "layer_index": 11,
+        "raw_gid": 9356
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/22",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        768,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "판형 바닥·상판 후보",
+      "visible_shape": "낮은 마름모 면, 가운데 길게 이어진 줄눈",
+      "visible_colors": "짙은 적갈색",
+      "depicted_material_candidate": "판재 표현, 실제 재질 미확정",
+      "surface_expression": "큰 직선 분할선",
+      "depicted_role": "판형 바닥·상판 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1352
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 200,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9359
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/23",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        896,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "판형 바닥·상판 후보",
+      "visible_shape": "낮은 마름모 면, 반대 사선 방향 줄눈",
+      "visible_colors": "짙은 적갈색",
+      "depicted_material_candidate": "판재 표현, 실제 재질 미확정",
+      "surface_expression": "큰 직선 분할선",
+      "depicted_role": "판형 바닥·상판 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1353
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1163,
+        "map_count": 8,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 202,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9360
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/28",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        512,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "짙은 갈회색 왼쪽 기둥과 상부 보",
+      "visible_colors": "갈회색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1358
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 48,
+        "map_count": 7,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 212,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9365
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/29",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        640,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "짙은 갈회색 오른쪽 기둥과 상부 보",
+      "visible_colors": "갈회색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1359
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 52,
+        "map_count": 9,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 214,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9366
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/30",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        768,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "짙은 갈회색 왼쪽 기둥과 반대 사선 보",
+      "visible_colors": "갈회색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1361
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 9,
+        "map_count": 2,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 216,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9367
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/31",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        896,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 시설 기둥·상부 보",
+      "visible_shape": "짙은 갈회색 오른쪽 기둥과 반대 사선 보",
+      "visible_colors": "갈회색",
+      "depicted_material_candidate": "도장 부재 인상",
+      "surface_expression": "직선 가장자리",
+      "depicted_role": "철도 시설 기둥·상부 보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1362
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 9,
+        "map_count": 2,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 218,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9368
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/38",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        768,
+        1024,
+        128,
+        256
+      ],
+      "identity_candidate": "판형 구조 조각",
+      "visible_shape": "낮은 짙은 갈색 판과 여러 가장자리 돌출 조각; 회색 배경형 영역",
+      "visible_colors": "갈회색",
+      "depicted_material_candidate": "판재 인상, 정확한 역할 미확정",
+      "surface_expression": "긴 직선 줄눈",
+      "depicted_role": "판형 구조 조각",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1369
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 542,
+        "map_count": 10,
+        "example_cell": "58_1.tmx",
+        "blob_sha": "1d345445cf6344a2f08f56625eb3fe1de8bbad7b",
+        "x": 232,
+        "y": 93,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9375
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/44",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        512,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "목제 발판형 조각",
+      "visible_shape": "갈색 판재 마름모 상면과 낮은 받침, 가장자리 작은 돌출",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "나란한 판재 줄과 나뭇결",
+      "depicted_role": "목제 발판형 조각",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1376
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3149,
+        "map_count": 34,
+        "example_cell": "50_7.tmx",
+        "blob_sha": "0e17613c617ec183c1d7b0441c117b98c0369655",
+        "x": 242,
+        "y": 173,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 9381
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/45",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        640,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "목제 발판형 조각",
+      "visible_shape": "갈색 판재 마름모 상면과 낮은 받침, 모서리 돌출 차이",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "나란한 판재 줄",
+      "depicted_role": "목제 발판형 조각",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1377
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 9907,
+        "map_count": 58,
+        "example_cell": "41_26.tmx",
+        "blob_sha": "06500c7209ee25ca6a2dfd89febafcec81c18608",
+        "x": 169,
+        "y": 124,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 9382
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/47",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        896,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "목제 발판형 조각",
+      "visible_shape": "갈색 판재 상면 및 오른쪽 낮은 돌출 받침",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "목재 인상",
+      "surface_expression": "나란한 판재 줄",
+      "depicted_role": "목제 발판형 조각",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1379
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1734,
+        "map_count": 23,
+        "example_cell": "50_9.tmx",
+        "blob_sha": "05e9d1ebf1a9e9dcb3b040fa34f00a8a6355166f",
+        "x": 161,
+        "y": 146,
+        "level": 0,
+        "layer": "Floor",
+        "layer_index": 0,
+        "raw_gid": 9384
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/48",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        0,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 건널목 신호기 후보",
+      "visible_shape": "밝은 기둥, 황흑 사선 무늬 표지, 붉은 원형 등 두 개, 받침",
+      "visible_colors": "백회색·황색·검정·적색",
+      "depicted_material_candidate": "금속 기둥·도장 표지·등 렌즈 인상",
+      "surface_expression": "줄무늬·원형 렌즈",
+      "depicted_role": "철도 건널목 신호기 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1380
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 35,
+        "map_count": 21,
+        "example_cell": "7_30.tmx",
+        "blob_sha": "0d6cdd1c3e9688bdd999f640c89b38ccfd0eca3e",
+        "x": 197,
+        "y": 192,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9385
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/49",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        128,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 건널목 신호기 후보",
+      "visible_shape": "밝은 기둥 및 황흑 표지와 붉은 원형 등; 주변 분리 조각도 보임",
+      "visible_colors": "백회색·황색·검정·적색",
+      "depicted_material_candidate": "금속·도장 표지 인상",
+      "surface_expression": "줄무늬·원형 렌즈",
+      "depicted_role": "철도 건널목 신호기 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1381
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 39,
+        "map_count": 31,
+        "example_cell": "30_31.tmx",
+        "blob_sha": "0646157e41d7294ea80911aacd2418574225be3c",
+        "x": 38,
+        "y": 193,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9386
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/50",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        256,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 건널목 신호기 후보",
+      "visible_shape": "기둥 뒤쪽처럼 보이는 회색 X자 판과 어두운 등 하우징",
+      "visible_colors": "회색·황색·검정",
+      "depicted_material_candidate": "금속·도장 표지 인상",
+      "surface_expression": "회색 판과 검정 띠",
+      "depicted_role": "철도 건널목 신호기 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1383
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 32,
+        "map_count": 20,
+        "example_cell": "7_30.tmx",
+        "blob_sha": "0d6cdd1c3e9688bdd999f640c89b38ccfd0eca3e",
+        "x": 189,
+        "y": 198,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9387
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/51",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        384,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 건널목 신호기 후보",
+      "visible_shape": "회색 X자 판, 어두운 원형 하우징과 긴 기둥, 낮은 받침",
+      "visible_colors": "회색·황색·검정",
+      "depicted_material_candidate": "금속·도장 표지 인상",
+      "surface_expression": "회색 판과 검정 띠",
+      "depicted_role": "철도 건널목 신호기 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1384
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 34,
+        "map_count": 26,
+        "example_cell": "30_31.tmx",
+        "blob_sha": "0646157e41d7294ea80911aacd2418574225be3c",
+        "x": 29,
+        "y": 179,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9388
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/52",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        512,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 전환 레버 후보",
+      "visible_shape": "낮은 갈색 사각 받침에 굽은 기계부, 길고 가는 손잡이와 황색 표지",
+      "visible_colors": "갈색·회색·황색",
+      "depicted_material_candidate": "목재형 받침·금속형 레버 인상",
+      "surface_expression": "볼트형 점, 녹슨 듯한 얼룩",
+      "depicted_role": "철도 전환 레버 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1385
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 8,
+        "map_count": 4,
+        "example_cell": "8_26.tmx",
+        "blob_sha": "4202ce82cf071856ecfe3633f5437e1ea27c6efe",
+        "x": 61,
+        "y": 47,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9389
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/53",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        640,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 전환기 주변 조각 후보",
+      "visible_shape": "낮은 가는 갈색 선과 작은 각진 조각만 보임",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "재질 미확정",
+      "surface_expression": "가느다란 선",
+      "depicted_role": "철도 전환기 주변 조각 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1386
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 8,
+        "map_count": 4,
+        "example_cell": "8_26.tmx",
+        "blob_sha": "4202ce82cf071856ecfe3633f5437e1ea27c6efe",
+        "x": 62,
+        "y": 47,
+        "level": 0,
+        "layer": "FloorOverlay2",
+        "layer_index": 2,
+        "raw_gid": 9390
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/54",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        768,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 전환기 주변 조각 후보",
+      "visible_shape": "반대쪽 가는 갈색 선과 작은 각진 조각",
+      "visible_colors": "갈색",
+      "depicted_material_candidate": "재질 미확정",
+      "surface_expression": "가느다란 선",
+      "depicted_role": "철도 전환기 주변 조각 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1387
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 16,
+        "map_count": 6,
+        "example_cell": "8_26.tmx",
+        "blob_sha": "4202ce82cf071856ecfe3633f5437e1ea27c6efe",
+        "x": 69,
+        "y": 38,
+        "level": 0,
+        "layer": "FloorOverlay2",
+        "layer_index": 2,
+        "raw_gid": 9391
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/55",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        896,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "철도 전환 레버 후보",
+      "visible_shape": "낮은 갈색 받침, 굽은 기계부와 긴 세로 손잡이; 황색 표시",
+      "visible_colors": "갈색·회색·황색",
+      "depicted_material_candidate": "목재형 받침·금속형 레버 인상",
+      "surface_expression": "볼트형 점 및 불균일 명암",
+      "depicted_role": "철도 전환 레버 후보",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1388
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 16,
+        "map_count": 6,
+        "example_cell": "8_26.tmx",
+        "blob_sha": "4202ce82cf071856ecfe3633f5437e1ea27c6efe",
+        "x": 54,
+        "y": 37,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 9392
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/56",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        0,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "사다리형 구조",
+      "visible_shape": "두 가는 적갈색 세로대와 일정 간격의 가로 발판",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "금속 또는 목재 부재 인상, 미확정",
+      "surface_expression": "반복 직선 부재",
+      "depicted_role": "사다리형 구조",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1389
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "24_20.tmx",
+        "blob_sha": "0bacbb291a330585de18f744705c0d1019200710",
+        "x": 216,
+        "y": 216,
+        "level": 1,
+        "layer": "FloorOverlay2",
+        "layer_index": 28,
+        "raw_gid": 9393
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "industry_railroad_05/57",
+      "source_png": "Tiles/2x/industry_railroad_05.png",
+      "source_blob_sha": "c36be308bd829108bb7079554000870248bfd370",
+      "source_wh": [
+        1024,
+        2048
+      ],
+      "crop_xywh": [
+        128,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "사다리형 구조",
+      "visible_shape": "두 가는 적갈색 세로대와 반대 화면 사선의 가로 발판",
+      "visible_colors": "적갈색",
+      "depicted_material_candidate": "금속 또는 목재 부재 인상, 미확정",
+      "surface_expression": "반복 직선 부재",
+      "depicted_role": "사다리형 구조",
+      "prior_scope": "v31_screened_thumbnail_only",
+      "d03_locator": {
+        "shard": "tile_knowledge_09.jsonl.gz",
+        "line": 1390
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 1,
+        "example_cell": "25_20.tmx",
+        "blob_sha": "10d265f6c64a78a868e1135b6e33ac8b0e006226",
+        "x": 255,
+        "y": 136,
+        "level": -1,
+        "layer": "FloorOverlay8",
+        "layer_index": 8,
+        "raw_gid": 9394
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/8",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 두 경사면이 세로 마루에서 만나며 화면 아래쪽으로 벌어짐",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1748
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 16,
+        "map_count": 13,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 171,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15697
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/9",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 두 경사면이 높은 꼭짓점에서 만나고 양옆으로 내려감",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1759
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 5,
+        "map_count": 4,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 173,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15698
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/10",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 뾰족한 꼭짓점과 양쪽 경사면; 아래쪽 가는 선",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1652
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 2,
+        "map_count": 2,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 175,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15699
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/13",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 두 경사면이 아래쪽 꼭짓점에서 만나는 형태",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1675
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 181,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15702
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/14",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "작은 사선 붉은 면과 넓은 빈 영역",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1676
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 70,
+        "map_count": 21,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 183,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15703
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/15",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        256,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 두 경사면이 옆으로 이어진 낮은 V형",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1677
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 8,
+        "map_count": 3,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 185,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15704
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/16",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "검은 ㄱ자형 외곽 안의 붉은 작은 지붕 면; 보조 표현 가능",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1678
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 25,
+        "map_count": 5,
+        "example_cell": "3_37.tmx",
+        "blob_sha": "0426a8c427e4541f15f52e2f8d33fef836300285",
+        "x": 33,
+        "y": 169,
+        "level": 1,
+        "layer": "FloorOverlay",
+        "layer_index": 19,
+        "raw_gid": 15705
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/17",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "붉은 낮은 경사면과 중앙 접합부; 검은 외곽 일부",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1679
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 29,
+        "map_count": 4,
+        "example_cell": "3_37.tmx",
+        "blob_sha": "0426a8c427e4541f15f52e2f8d33fef836300285",
+        "x": 35,
+        "y": 161,
+        "level": 1,
+        "layer": "FloorOverlay",
+        "layer_index": 19,
+        "raw_gid": 15706
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/20",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        512,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "작은 붉은 복합 경사면과 빈 영역",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1683
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 4,
+        "map_count": 4,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 191,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15709
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/24",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 긴 경사면의 낮은 끝; 사선 판형 줄무늬",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1687
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 18,
+        "map_count": 14,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 199,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15713
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/25",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 긴 경사면의 중간 조각",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1688
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 5,
+        "map_count": 4,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 201,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15714
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/26",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "높은 쪽 붉은 경사면과 꼭짓점 가까운 경계",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1689
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 2,
+        "map_count": 2,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 203,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15715
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/27",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "반대쪽 높은 붉은 경사면과 넓은 회색 보조 영역",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1690
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 205,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15716
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/28",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "반대쪽 붉은 경사면 중간 조각",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1691
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 4,
+        "map_count": 3,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 207,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15717
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/29",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "반대쪽 붉은 경사면 낮은 끝",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1692
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 14,
+        "map_count": 11,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 209,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15718
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/30",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "붉은 넓은 평면형 영역과 작은 복합 경사면 일부; 보조 표현 혼재",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1694
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 24,
+        "map_count": 16,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 211,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15719
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/31",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        768,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 넓은 테두리형 영역과 작은 경사면; 정확한 역할 미확정",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1695
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 25,
+        "map_count": 18,
+        "example_cell": "3_37.tmx",
+        "blob_sha": "0426a8c427e4541f15f52e2f8d33fef836300285",
+        "x": 37,
+        "y": 162,
+        "level": 1,
+        "layer": "FloorOverlay",
+        "layer_index": 19,
+        "raw_gid": 15720
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/35",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        1024,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 사선 경사판, 밝은 줄과 어두운 줄 반복",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1699
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 537,
+        "map_count": 18,
+        "example_cell": "14_47.tmx",
+        "blob_sha": "0646ed09a4f4598bf6497c9c2286561396af27a5",
+        "x": 193,
+        "y": 234,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 12,
+        "raw_gid": 15724
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/36",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        1024,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 경사판 중간 조각; 단계형 측면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1700
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 491,
+        "map_count": 18,
+        "example_cell": "14_47.tmx",
+        "blob_sha": "0646ed09a4f4598bf6497c9c2286561396af27a5",
+        "x": 194,
+        "y": 234,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 12,
+        "raw_gid": 15725
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/37",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        1024,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 경사판 낮은 끝; 반복 돌출 가장자리",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1701
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1539,
+        "map_count": 34,
+        "example_cell": "51_5.tmx",
+        "blob_sha": "054eef15f3f0c1f8513775e2f7543290987d8bfa",
+        "x": 32,
+        "y": 191,
+        "level": 6,
+        "layer": "FloorOverlay1",
+        "layer_index": 55,
+        "raw_gid": 15726
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/40",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 양쪽 경사면이 세로 마루에서 만남",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1705
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 75,
+        "map_count": 20,
+        "example_cell": "51_5.tmx",
+        "blob_sha": "054eef15f3f0c1f8513775e2f7543290987d8bfa",
+        "x": 32,
+        "y": 207,
+        "level": 6,
+        "layer": "FloorOverlay1",
+        "layer_index": 55,
+        "raw_gid": 15729
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/41",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 뾰족한 꼭짓점과 양면 경사",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1706
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 7,
+        "map_count": 6,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 233,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15730
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/42",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "높은 회색 꼭짓점 및 밝고 어두운 경사면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1707
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 3,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 235,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15731
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/43",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "밝은 회색 보조 영역과 경사 조각 일부",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1708
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 23,
+        "map_count": 7,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 237,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15732
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/44",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 두 경사면이 아래쪽 꼭짓점에서 만남",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1709
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 2,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 239,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15733
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/45",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 아래쪽으로 향하는 쐐기형 경사 조각",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1710
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 241,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15734
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/46",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "작은 사선 회색 면과 빈 영역",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1711
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 52,
+        "map_count": 6,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 243,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15735
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/47",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        1280,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 두 경사면이 옆으로 이어진 낮은 V형",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1712
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 40,
+        "map_count": 4,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 245,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15736
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/48",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "낮은 밝은 회색 지붕 면과 가로 마루형 선",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1713
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "P"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1149,
+        "map_count": 16,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 247,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15737
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/49",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "낮은 회색 경사면 및 짙은 사선 줄무늬",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1714
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 4173,
+        "map_count": 7,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 249,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15738
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/50",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "회색 경사면과 작은 접합부; 주변 보조 영역",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1716
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 32,
+        "map_count": 3,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 251,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15739
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/51",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 복합 경사면 또는 마루 부분",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1717
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "58_2.tmx",
+        "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+        "x": 253,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15740
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/52",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 작은 V형 경사면, 밝은 면과 어두운 면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1718
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 2,
+        "map_count": 2,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 0,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15741
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/54",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        1536,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "회색 단색 평면형 사각 영역; 지붕 면인지 보조 표현인지 미확정",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1720
+      },
+      "prior_field_states": {
+        "T02": "P",
+        "T05": "N",
+        "T06": "N",
+        "T07": "P",
+        "T08": "N",
+        "T10": "P"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 76590,
+        "map_count": 96,
+        "example_cell": "50_5.tmx",
+        "blob_sha": "03cefc61dccecefccd25db325d4ec0b4eb783bb8",
+        "x": 209,
+        "y": 82,
+        "level": 4,
+        "layer": "FloorOverlay",
+        "layer_index": 40,
+        "raw_gid": 15743
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/56",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 긴 경사면의 낮은 끝; 반복 사선 줄",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1722
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 57,
+        "map_count": 22,
+        "example_cell": "51_5.tmx",
+        "blob_sha": "054eef15f3f0c1f8513775e2f7543290987d8bfa",
+        "x": 15,
+        "y": 207,
+        "level": 6,
+        "layer": "FloorOverlay1",
+        "layer_index": 55,
+        "raw_gid": 15745
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/57",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 긴 경사면 중간 조각",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1723
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 8,
+        "map_count": 7,
+        "example_cell": "8_24.tmx",
+        "blob_sha": "07963640d841bce559b4a8a61811f3b35d8b174d",
+        "x": 25,
+        "y": 152,
+        "level": 5,
+        "layer": "FloorOverlay1",
+        "layer_index": 41,
+        "raw_gid": 15746
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/58",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 높은 경사면 및 꼭짓점 가까운 경계",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1724
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 5,
+        "map_count": 5,
+        "example_cell": "48_6.tmx",
+        "blob_sha": "3dad51cc586858defc9df392283cdc36c5c06d23",
+        "x": 173,
+        "y": 25,
+        "level": 3,
+        "layer": "FloorOverlay1",
+        "layer_index": 33,
+        "raw_gid": 15747
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/59",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 경사면의 높은 쪽",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1725
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 3,
+        "example_cell": "48_8.tmx",
+        "blob_sha": "58758d4d4e5c81d87d28de3c34c82054c881b957",
+        "x": 120,
+        "y": 97,
+        "level": 7,
+        "layer": "FloorOverlay1",
+        "layer_index": 56,
+        "raw_gid": 15748
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/60",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 경사면 중간",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1727
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 5,
+        "map_count": 5,
+        "example_cell": "8_24.tmx",
+        "blob_sha": "07963640d841bce559b4a8a61811f3b35d8b174d",
+        "x": 26,
+        "y": 151,
+        "level": 5,
+        "layer": "FloorOverlay1",
+        "layer_index": 41,
+        "raw_gid": 15749
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/61",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 경사면 낮은 끝",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1728
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 68,
+        "map_count": 17,
+        "example_cell": "51_5.tmx",
+        "blob_sha": "054eef15f3f0c1f8513775e2f7543290987d8bfa",
+        "x": 32,
+        "y": 190,
+        "level": 6,
+        "layer": "FloorOverlay1",
+        "layer_index": 55,
+        "raw_gid": 15750
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/62",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "회색 단색 영역 및 작은 경사 부재 일부",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1729
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 13,
+        "map_count": 12,
+        "example_cell": "3_37.tmx",
+        "blob_sha": "0426a8c427e4541f15f52e2f8d33fef836300285",
+        "x": 9,
+        "y": 193,
+        "level": 1,
+        "layer": "FloorOverlay",
+        "layer_index": 19,
+        "raw_gid": 15751
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/63",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        1792,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "회색 넓은 보조 영역과 작은 복합 지붕 면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1730
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 10,
+        "map_count": 9,
+        "example_cell": "50_5.tmx",
+        "blob_sha": "03cefc61dccecefccd25db325d4ec0b4eb783bb8",
+        "x": 120,
+        "y": 79,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15752
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/64",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        2048,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "검은 굵은 ㄱ자 외곽과 회색 경사면 일부; 보조 표현 가능",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1731
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 24,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15753
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/65",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        2048,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "검은 외곽과 작은 회색 지붕 면; 독립 지붕 여부 미확정",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1732
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 9,
+        "map_count": 2,
+        "example_cell": "27_32.tmx",
+        "blob_sha": "68e665aaffc4c8084608aaf764f4f444a68a3821",
+        "x": 240,
+        "y": 25,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 12,
+        "raw_gid": 15754
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/70",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        2048,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 경사면 두 조각이 모서리에서 만나는 형태",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1738
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 15,
+        "map_count": 3,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 28,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15759
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/71",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        2048,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 경사면 및 가는 세로 경계; 밝은 바탕 영역",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1739
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 29,
+        "map_count": 5,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 30,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15760
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/72",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 길쭉한 사선 경사면, 낮은 쪽으로 이어지는 반복 줄",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1740
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 32,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15761
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/73",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 사선 경사면 윗부분과 반복 줄",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1741
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 34,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15762
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/74",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 길쭉한 사선 경사면; 계단형 측면",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1742
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 36,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15763
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/75",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 높은 경사면 및 상단 가는 경계",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1743
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 38,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15764
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/76",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "지붕 조각·보조 표현 후보",
+      "visible_shape": "짙은 붉은색 반대 사선 경사면, 회색 보조 영역",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1744
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 40,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15765
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/77",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 붉은색 반대 사선 경사면, 낮은 쪽",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1745
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 42,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15766
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/78",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 붉은색 반대 사선 경사면 및 회색 바탕",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1746
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 44,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15767
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/79",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        2304,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 붉은색 반대 사선 경사면, 반복 돌출 끝",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1747
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 46,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15768
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/90",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        2816,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 낮은 경사면 일부, 중앙에 모이는 사선 줄",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1760
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 295,
+        "map_count": 6,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 48,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15779
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/91",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        2816,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 낮은 반대 경사면, 중앙 접합부",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1761
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 363,
+        "map_count": 8,
+        "example_cell": "25_20.tmx",
+        "blob_sha": "10d265f6c64a78a868e1135b6e33ac8b0e006226",
+        "x": 138,
+        "y": 66,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 26,
+        "raw_gid": 15780
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/92",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        2816,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 낮은 경사면 일부와 가로 테두리",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1762
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 79,
+        "map_count": 2,
+        "example_cell": "9_56.tmx",
+        "blob_sha": "27c02f1a15d0be354b2fcfef896f2f929400ed6e",
+        "x": 75,
+        "y": 191,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 12,
+        "raw_gid": 15781
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/93",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        2816,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "붉은 낮은 반대 경사면과 가로 테두리",
+      "visible_colors": "적갈색·짙은 갈색",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1763
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1528,
+        "map_count": 4,
+        "example_cell": "2_38.tmx",
+        "blob_sha": "63adda66bbc56bb52c129e33414c07db7ed6b421",
+        "x": 216,
+        "y": 31,
+        "level": 3,
+        "layer": "FloorOverlay",
+        "layer_index": 35,
+        "raw_gid": 15782
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/102",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        3072,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 낮은 경사면 일부와 어두운 사선 줄",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1655
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 3,
+        "map_count": 2,
+        "example_cell": "27_32.tmx",
+        "blob_sha": "68e665aaffc4c8084608aaf764f4f444a68a3821",
+        "x": 241,
+        "y": 141,
+        "level": 1,
+        "layer": "FloorOverlay1",
+        "layer_index": 12,
+        "raw_gid": 15791
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/103",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        3072,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "회색 낮은 반대 경사면과 밝은 사선 줄",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1656
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 21,
+        "map_count": 2,
+        "example_cell": "53_6.tmx",
+        "blob_sha": "71b96fc0704ce1f5685aa463ef57f5068144ad97",
+        "x": 107,
+        "y": 37,
+        "level": 2,
+        "layer": "FloorOverlay1",
+        "layer_index": 22,
+        "raw_gid": 15792
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/104",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        0,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 길쭉한 사선 경사면, 반복 줄",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1657
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 60,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15793
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/105",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        128,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 사선 경사면 윗부분",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1658
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 62,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15794
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/106",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        256,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 길쭉한 경사면, 단계형 가장자리",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1659
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 64,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15795
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/107",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        384,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "밝은 회색 높은 경사면과 가는 상단 경계",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1660
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 66,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15796
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/108",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        512,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 사선 경사면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1661
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 68,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15797
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/109",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        640,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 사선 경사면 낮은 쪽",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1662
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 70,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15798
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/110",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        768,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 사선 경사면",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1664
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 72,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15799
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    },
+    {
+      "source_key": "roofs_04/111",
+      "source_png": "Tiles/2x/roofs_04.png",
+      "source_blob_sha": "0a23c41d8ba561ca46ffb4fb77304efce754ecd3",
+      "source_wh": [
+        1024,
+        3840
+      ],
+      "crop_xywh": [
+        896,
+        3328,
+        128,
+        256
+      ],
+      "identity_candidate": "줄무늬 경사 지붕 구성 조각",
+      "visible_shape": "짙은 회색 반대 사선 경사면 낮은 쪽, 반복 돌출 끝",
+      "visible_colors": "회색·백회색·검정",
+      "depicted_material_candidate": "반복 돌출 줄이 있는 판형 지붕 마감 인상; 금속 가능성은 추론, 실제 재질 미확정",
+      "surface_expression": "평행한 긴 줄과 밝고 어두운 띠; 일부 슬롯에는 마스크형/보조 영역",
+      "depicted_role": "지붕의 분할 표현 후보; 실제 경사·조립 및 보조 영역 미확정",
+      "prior_scope": "previous_individual_visual_review",
+      "d03_locator": {
+        "shard": "tile_knowledge_15.jsonl.gz",
+        "line": 1665
+      },
+      "prior_field_states": {
+        "T02": "N",
+        "T05": "N",
+        "T06": "N",
+        "T07": "N",
+        "T08": "N",
+        "T10": "N"
+      },
+      "map_evidence": {
+        "kind": "MAP_D01_REUSE",
+        "placement_count": 1,
+        "map_count": 1,
+        "example_cell": "59_2.tmx",
+        "blob_sha": "8347369689e589f036e151d2fed5c7d993bb6922",
+        "x": 74,
+        "y": 119,
+        "level": 0,
+        "layer": "FloorOverlay",
+        "layer_index": 1,
+        "raw_gid": 15800
+      },
+      "evidence_type": "VISUAL",
+      "new_certification": false,
+      "limits": "전체 원본 시트 직접 관찰, 개별 픽셀 확대 재측정 없음. 방향은 화면상 형태; 게임 방향, 재질 물성 및 기능 미확정."
+    }
+  ],
+  "stats": {
+    "industry_railroad_05": {
+      "keys": 29,
+      "placements": 16929
+    },
+    "floors_interior_tilesandwood_01": {
+      "keys": 12,
+      "placements": 13811
+    },
+    "roofs_04": {
+      "keys": 68,
+      "placements": 87499
+    }
+  },
+  "map_examples": [
+    {
+      "path": "B4220.3_MapExport_256/tmx/28_31.tmx",
+      "blob_sha": "449760ed7548ceb9834a4ffa27bf07f167820acf",
+      "level": 2,
+      "x": 93,
+      "y": 249,
+      "layers": [
+        {
+          "index": 26,
+          "name": "FloorOverlay",
+          "key": "floors_interior_tilesandwood_01/40",
+          "raw_gid": 7025
+        },
+        {
+          "index": 27,
+          "name": "FloorOverlay1",
+          "key": "floors_interior_tilesandwood_01/56",
+          "raw_gid": 7041
+        }
+      ],
+      "interpretation": "Same coordinate base wood floor and debris overlay. Not replacement floor."
+    },
+    {
+      "path": "B4220.3_MapExport_256/tmx/51_5.tmx",
+      "blob_sha": "054eef15f3f0c1f8513775e2f7543290987d8bfa",
+      "level": 6,
+      "x": 32,
+      "y": 207,
+      "layers": [
+        {
+          "index": 54,
+          "name": "FloorOverlay",
+          "key": "ceilings_01/0",
+          "raw_gid": 1793
+        },
+        {
+          "index": 55,
+          "name": "FloorOverlay1",
+          "key": "roofs_04/40",
+          "raw_gid": 15729
+        }
+      ],
+      "nearby": [
+        {
+          "x": 32,
+          "y": 206,
+          "key": "roofs_04/37",
+          "raw_gid": 15726
+        },
+        {
+          "x": 31,
+          "y": 207,
+          "key": "roofs_04/32",
+          "raw_gid": 15721
+        }
+      ],
+      "interpretation": "Roof over ceiling at one actual coordinate; other neighboring roof fragments; no universal rule."
+    },
+    {
+      "path": "B4220.3_MapExport_256/tmx/58_2.tmx",
+      "blob_sha": "0794bd884513ce8c7c81b2b6b63f28d733f1955b",
+      "level": 0,
+      "x": 199,
+      "y": 119,
+      "layers": [
+        {
+          "index": 0,
+          "name": "Floor",
+          "key": "blends_natural_01/22",
+          "raw_gid": 615
+        },
+        {
+          "index": 1,
+          "name": "FloorOverlay",
+          "key": "roofs_04/24",
+          "raw_gid": 15713
+        }
+      ],
+      "interpretation": "Ground-level roof sprite occurrence above natural ground, unlike elevated example. May be display/test or other placement; purpose unverified. Map occurrence alone does not prove normal installation."
+    }
+  ],
+  "cumulative": {
+    "previous": 229,
+    "new": 109,
+    "unique": 338,
+    "P1_original": 15967,
+    "P1_remaining": 15629
+  },
+  "limits": "No alpha recalculation, no raw definition re-extraction, no official certifications, no automatic inference of complete assembly. Roof family some slots include masks/auxiliary shapes. Some descriptions share family-level wording."
+}
