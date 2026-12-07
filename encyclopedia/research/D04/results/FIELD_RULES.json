@@ -1,0 +1,94 @@
+{
+  "field_names": {
+    "T01": "기본 정보",
+    "T02": "명칭 및 정체",
+    "T03": "분류",
+    "T04": "원본 이미지",
+    "T05": "외형",
+    "T06": "색상",
+    "T07": "재질",
+    "T08": "표면",
+    "T09": "방향",
+    "T10": "부품 역할",
+    "T11": "연결 관계",
+    "T12": "변형",
+    "T13": "원본 속성",
+    "T14": "배치",
+    "T15": "기능",
+    "T16": "관련 가구 및 식별 특징",
+    "T17": "근거 및 판정"
+  },
+  "states": {
+    "A": "ANSWERED scoped only",
+    "P": "PARTIAL evidence, no completion claim",
+    "U": "UNKNOWN after bounded source lookup",
+    "N": "NOT_REVIEWED at field specificity"
+  },
+  "historical_columns": {
+    "T02": "T02_identity_candidate",
+    "T03": "T03_category_candidate",
+    "T05": "T05_visible_features",
+    "T06": "T06_color_description",
+    "T07": "T07_material_candidate",
+    "T08": "T08_surface_description",
+    "T09": "T09_orientation_candidate",
+    "T10": "T10_part_role_candidate",
+    "T11": "T11_relationship_candidate"
+  },
+  "raw_attribute_mapping": {
+    "T02": [
+      "CustomName",
+      "GroupName"
+    ],
+    "T07": [
+      "Material",
+      "Material2",
+      "Material3",
+      "MaterialType",
+      "FloorMaterial",
+      "SeatMaterial"
+    ],
+    "T09": [
+      "Facing",
+      "SlopedSurfaceDirection"
+    ],
+    "T11": [
+      "SpriteGridPos",
+      "CornerNorthWall",
+      "CornerWestWall",
+      "DoubleDoor",
+      "GarageDoor"
+    ],
+    "T12": [
+      "SnowTile",
+      "BurntTile",
+      "SmashedTileOffset",
+      "GlassRemovedOffset",
+      "OpenTileOffset",
+      "DamagedSprite",
+      "StackReplaceTileOffset"
+    ],
+    "T15": [
+      "IsoType",
+      "container",
+      "ContainerCapacity",
+      "Surface",
+      "BedType",
+      "IsMoveAble",
+      "IsTable",
+      "GenericCraftingSurface",
+      "solid",
+      "solidtrans",
+      "BlocksPlacement",
+      "wall",
+      "WallN",
+      "WallW",
+      "WallSE",
+      "waterPiped",
+      "LightRadius",
+      "doorN",
+      "doorW"
+    ]
+  },
+  "limits": "Conservative gap triage, not full C04 contract or semantic quality test. Color/surface may be embedded in historical free text; not dedicated field. No assumed N/A. T14 A only for complete exported tile layers."
+}

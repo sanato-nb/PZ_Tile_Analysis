@@ -1,0 +1,318 @@
+{
+  "appliances_refrigeration_01/20": {
+    "source_key": "appliances_refrigeration_01/20",
+    "d03_locator": {
+      "shard": "tile_knowledge_01.jsonl.gz",
+      "line": 1838
+    },
+    "map_status": "FOUND",
+    "v31_scope": "previous_individual_visual_review",
+    "png_status": "NONEMPTY_ALPHA_CANDIDATE",
+    "crop_candidate": {
+      "path": "Tiles/2x/appliances_refrigeration_01.png",
+      "crop_xywh": [
+        512,
+        512,
+        128,
+        256
+      ]
+    },
+    "primary_route": "P0_MAP_EVIDENCE_RECONCILIATION",
+    "review_flags": [
+      "B42_EXPLICIT_PROPERTY_DISAGREEMENT",
+      "ALL_SOURCE_EXPLICIT_PROPERTY_DISAGREEMENT"
+    ],
+    "field_states": {
+      "T01": "P",
+      "T02": "P",
+      "T03": "N",
+      "T04": "P",
+      "T05": "P",
+      "T06": "N",
+      "T07": "P",
+      "T08": "N",
+      "T09": "P",
+      "T10": "P",
+      "T11": "P",
+      "T12": "N",
+      "T13": "P",
+      "T14": "A",
+      "T15": "P",
+      "T16": "N",
+      "T17": "P"
+    },
+    "field_reasons": {
+      "T01": "Exact comparison key; build/namespace not resolved.",
+      "T02": "Historical candidate and B42 raw fields: CustomName,GroupName; not runtime, material or semantic confirmation.",
+      "T03": "No dedicated reviewed field in D03; applicability not established.",
+      "T04": "PNG evidence scope: NONEMPTY_ALPHA_CANDIDATE; v31 scope: previous_individual_visual_review; no new semantic inspection.",
+      "T05": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T06": "No dedicated reviewed field in D03; applicability not established.",
+      "T07": "B42 raw fields: Material,Material2,Material3; not runtime, material or semantic confirmation.",
+      "T08": "No dedicated reviewed field in D03; applicability not established.",
+      "T09": "B42 raw fields: Facing; not runtime, material or semantic confirmation.",
+      "T10": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T11": "B42 raw fields: SpriteGridPos; not runtime, material or semantic confirmation.",
+      "T12": "No dedicated reviewed field in D03; applicability not established.",
+      "T13": "Source-specific slots and properties (including empty values) retained.",
+      "T14": "Complete 4914 TMX tile-layer scope: FOUND; not whole game/TBX/object GIDs.",
+      "T15": "B42 raw fields: BlocksPlacement,ContainerCapacity,IsMoveAble,Surface,solidtrans; not runtime, material or semantic confirmation.",
+      "T16": "No dedicated reviewed field in D03; applicability not established.",
+      "T17": "Provenance and unresolved limits retained; no final certification."
+    },
+    "applicability": "UNDETERMINED unless scoped evidence; no automatic N/A",
+    "new_certification": false
+  },
+  "carpentry_02/4": {
+    "source_key": "carpentry_02/4",
+    "d03_locator": {
+      "shard": "tile_knowledge_02.jsonl.gz",
+      "line": 1815
+    },
+    "map_status": "FOUND",
+    "v31_scope": "v31_screened_thumbnail_only",
+    "png_status": "NONEMPTY_ALPHA_CANDIDATE",
+    "crop_candidate": {
+      "path": "Tiles/2x/carpentry_02.png",
+      "crop_xywh": [
+        512,
+        0,
+        128,
+        256
+      ]
+    },
+    "primary_route": "P0_MAP_EVIDENCE_RECONCILIATION",
+    "review_flags": [
+      "D03_REPRESENTATIVE_IDENTITY_CONFLICT"
+    ],
+    "field_states": {
+      "T01": "P",
+      "T02": "P",
+      "T03": "N",
+      "T04": "P",
+      "T05": "P",
+      "T06": "N",
+      "T07": "P",
+      "T08": "N",
+      "T09": "P",
+      "T10": "P",
+      "T11": "N",
+      "T12": "N",
+      "T13": "P",
+      "T14": "A",
+      "T15": "P",
+      "T16": "N",
+      "T17": "P"
+    },
+    "field_reasons": {
+      "T01": "Exact comparison key; build/namespace not resolved.",
+      "T02": "Historical candidate and B42 raw fields: CustomName,GroupName; not runtime, material or semantic confirmation.",
+      "T03": "No dedicated reviewed field in D03; applicability not established.",
+      "T04": "PNG evidence scope: NONEMPTY_ALPHA_CANDIDATE; v31 scope: v31_screened_thumbnail_only; no new semantic inspection.",
+      "T05": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T06": "No dedicated reviewed field in D03; applicability not established.",
+      "T07": "Historical candidate and B42 raw fields: Material,Material2; not runtime, material or semantic confirmation.",
+      "T08": "No dedicated reviewed field in D03; applicability not established.",
+      "T09": "Historical candidate and B42 raw fields: Facing; not runtime, material or semantic confirmation.",
+      "T10": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T11": "No dedicated reviewed field in D03; applicability not established.",
+      "T12": "No dedicated reviewed field in D03; applicability not established.",
+      "T13": "Source-specific slots and properties (including empty values) retained.",
+      "T14": "Complete 4914 TMX tile-layer scope: FOUND; not whole game/TBX/object GIDs.",
+      "T15": "B42 raw fields: BlocksPlacement,ContainerCapacity,GenericCraftingSurface,IsMoveAble,IsTable,Surface,container,solidtrans; not runtime, material or semantic confirmation.",
+      "T16": "No dedicated reviewed field in D03; applicability not established.",
+      "T17": "Provenance and unresolved limits retained; no final certification."
+    },
+    "applicability": "UNDETERMINED unless scoped evidence; no automatic N/A",
+    "new_certification": false
+  },
+  "furniture_bedding_01/8": {
+    "source_key": "furniture_bedding_01/8",
+    "d03_locator": {
+      "shard": "tile_knowledge_08.jsonl.gz",
+      "line": 1249
+    },
+    "map_status": "FOUND",
+    "v31_scope": "previous_individual_visual_review",
+    "png_status": "NONEMPTY_ALPHA_CANDIDATE",
+    "crop_candidate": {
+      "path": "Tiles/2x/furniture_bedding_01.png",
+      "crop_xywh": [
+        0,
+        256,
+        128,
+        256
+      ]
+    },
+    "primary_route": "P2_MAP_REUSE_AND_SEMANTIC_REVIEW",
+    "review_flags": [
+      "HISTORICAL_WORDING_REVIEW"
+    ],
+    "field_states": {
+      "T01": "P",
+      "T02": "P",
+      "T03": "N",
+      "T04": "P",
+      "T05": "P",
+      "T06": "N",
+      "T07": "P",
+      "T08": "N",
+      "T09": "P",
+      "T10": "P",
+      "T11": "P",
+      "T12": "N",
+      "T13": "P",
+      "T14": "A",
+      "T15": "P",
+      "T16": "N",
+      "T17": "P"
+    },
+    "field_reasons": {
+      "T01": "Exact comparison key; build/namespace not resolved.",
+      "T02": "Historical candidate and B42 raw fields: CustomName,GroupName; not runtime, material or semantic confirmation.",
+      "T03": "No dedicated reviewed field in D03; applicability not established.",
+      "T04": "PNG evidence scope: NONEMPTY_ALPHA_CANDIDATE; v31 scope: previous_individual_visual_review; no new semantic inspection.",
+      "T05": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T06": "No dedicated reviewed field in D03; applicability not established.",
+      "T07": "Historical candidate and B42 raw fields: Material,Material2,Material3; not runtime, material or semantic confirmation.",
+      "T08": "No dedicated reviewed field in D03; applicability not established.",
+      "T09": "B42 raw fields: Facing; not runtime, material or semantic confirmation.",
+      "T10": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T11": "B42 raw fields: SpriteGridPos; not runtime, material or semantic confirmation.",
+      "T12": "No dedicated reviewed field in D03; applicability not established.",
+      "T13": "Source-specific slots and properties (including empty values) retained.",
+      "T14": "Complete 4914 TMX tile-layer scope: FOUND; not whole game/TBX/object GIDs.",
+      "T15": "B42 raw fields: BedType,BlocksPlacement,IsMoveAble,Surface,solidtrans; not runtime, material or semantic confirmation.",
+      "T16": "No dedicated reviewed field in D03; applicability not established.",
+      "T17": "Provenance and unresolved limits retained; no final certification."
+    },
+    "applicability": "UNDETERMINED unless scoped evidence; no automatic N/A",
+    "new_certification": false
+  },
+  "furniture_seating_indoor_01/56": {
+    "source_key": "furniture_seating_indoor_01/56",
+    "d03_locator": {
+      "shard": "tile_knowledge_08.jsonl.gz",
+      "line": 1323
+    },
+    "map_status": "FOUND",
+    "v31_scope": "previous_individual_visual_review",
+    "png_status": "NONEMPTY_ALPHA_CANDIDATE",
+    "crop_candidate": {
+      "path": "Tiles/2x/furniture_seating_indoor_01.png",
+      "crop_xywh": [
+        0,
+        1792,
+        128,
+        256
+      ]
+    },
+    "primary_route": "P2_MAP_REUSE_AND_SEMANTIC_REVIEW",
+    "review_flags": [
+      "HISTORICAL_WORDING_REVIEW"
+    ],
+    "field_states": {
+      "T01": "P",
+      "T02": "P",
+      "T03": "P",
+      "T04": "P",
+      "T05": "P",
+      "T06": "N",
+      "T07": "P",
+      "T08": "N",
+      "T09": "P",
+      "T10": "P",
+      "T11": "P",
+      "T12": "N",
+      "T13": "P",
+      "T14": "A",
+      "T15": "P",
+      "T16": "N",
+      "T17": "P"
+    },
+    "field_reasons": {
+      "T01": "Exact comparison key; build/namespace not resolved.",
+      "T02": "Historical candidate and B42 raw fields: CustomName,GroupName; not runtime, material or semantic confirmation.",
+      "T03": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T04": "PNG evidence scope: NONEMPTY_ALPHA_CANDIDATE; v31 scope: previous_individual_visual_review; no new semantic inspection.",
+      "T05": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T06": "No dedicated reviewed field in D03; applicability not established.",
+      "T07": "Historical candidate and B42 raw fields: Material,Material2,MaterialType,SeatMaterial; not runtime, material or semantic confirmation.",
+      "T08": "No dedicated reviewed field in D03; applicability not established.",
+      "T09": "B42 raw fields: Facing; not runtime, material or semantic confirmation.",
+      "T10": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T11": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T12": "No dedicated reviewed field in D03; applicability not established.",
+      "T13": "Source-specific slots and properties (including empty values) retained.",
+      "T14": "Complete 4914 TMX tile-layer scope: FOUND; not whole game/TBX/object GIDs.",
+      "T15": "B42 raw fields: BedType,BlocksPlacement,IsMoveAble,Surface; not runtime, material or semantic confirmation.",
+      "T16": "No dedicated reviewed field in D03; applicability not established.",
+      "T17": "Provenance and unresolved limits retained; no final certification."
+    },
+    "applicability": "UNDETERMINED unless scoped evidence; no automatic N/A",
+    "new_certification": false
+  },
+  "walls_exterior_house_01/35": {
+    "source_key": "walls_exterior_house_01/35",
+    "d03_locator": {
+      "shard": "tile_knowledge_25.jsonl.gz",
+      "line": 1283
+    },
+    "map_status": "FOUND",
+    "v31_scope": "previous_individual_visual_review",
+    "png_status": "NONEMPTY_ALPHA_CANDIDATE",
+    "crop_candidate": {
+      "path": "Tiles/2x/walls_exterior_house_01.png",
+      "crop_xywh": [
+        384,
+        1024,
+        128,
+        256
+      ]
+    },
+    "primary_route": "P2_MAP_REUSE_AND_SEMANTIC_REVIEW",
+    "review_flags": [
+      "HISTORICAL_WORDING_REVIEW"
+    ],
+    "field_states": {
+      "T01": "P",
+      "T02": "P",
+      "T03": "P",
+      "T04": "P",
+      "T05": "P",
+      "T06": "N",
+      "T07": "P",
+      "T08": "N",
+      "T09": "N",
+      "T10": "P",
+      "T11": "P",
+      "T12": "N",
+      "T13": "P",
+      "T14": "A",
+      "T15": "P",
+      "T16": "N",
+      "T17": "P"
+    },
+    "field_reasons": {
+      "T01": "Exact comparison key; build/namespace not resolved.",
+      "T02": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T03": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T04": "PNG evidence scope: NONEMPTY_ALPHA_CANDIDATE; v31 scope: previous_individual_visual_review; no new semantic inspection.",
+      "T05": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T06": "No dedicated reviewed field in D03; applicability not established.",
+      "T07": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T08": "No dedicated reviewed field in D03; applicability not established.",
+      "T09": "No dedicated reviewed field in D03; applicability not established.",
+      "T10": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T11": "Historical candidate text exists; quality and meaning not fully adjudicated.",
+      "T12": "No dedicated reviewed field in D03; applicability not established.",
+      "T13": "Source-specific slots and properties (including empty values) retained.",
+      "T14": "Complete 4914 TMX tile-layer scope: FOUND; not whole game/TBX/object GIDs.",
+      "T15": "B42 raw fields: WallSE,wall; not runtime, material or semantic confirmation.",
+      "T16": "No dedicated reviewed field in D03; applicability not established.",
+      "T17": "Provenance and unresolved limits retained; no final certification."
+    },
+    "applicability": "UNDETERMINED unless scoped evidence; no automatic N/A",
+    "new_certification": false
+  }
+}
