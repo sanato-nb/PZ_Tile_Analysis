@@ -1,0 +1,35 @@
+name: PZ encyclopedia D02 restore historical knowledge
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-d02-history.yml'
+      - 'encyclopedia/research/D02/extract_v258_history.py'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            analysis/current/v257
+            analysis/current/v258
+            scripts
+            encyclopedia/research/D02
+      - name: Restore and extract read-only
+        run: python encyclopedia/research/D02/extract_v258_history.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-d02-v258-history
+          path: encyclopedia/research/D02/v258/
+      - name: Save extracted evidence on existing work branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/D02/v258/
+          git commit -m "D02: extract verified v258 historical tile evidence"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
