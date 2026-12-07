@@ -1,0 +1,46 @@
+{
+  "unit": "D02",
+  "source_sha256": {
+    "v31_전체33600_시각접촉시트검토현황.csv": "9b23923e357ea95d0c3c6268916c54a148d434f504acd7236033322d5a38296e",
+    "v31_신규24992_접촉시트증거.csv": "f75d0187792a0dd5d62785ca0f64b467d6f1bb2935b50f69f8c0096a0ce7f200"
+  },
+  "unique_keys": 33600,
+  "new_contact_screening": 24992,
+  "scope_counts": {
+    "v28_ai_contact_sheet_review": 156,
+    "v31_screened_thumbnail_only": 24992,
+    "previous_individual_visual_review": 6442,
+    "broad_visual_kind": 621,
+    "broad_visual_part": 1177,
+    "v29_ai_contact_sheet_review": 192,
+    "broad_visual_ambiguous": 19,
+    "seen_but_semantic_deferred": 1
+  },
+  "sheet_count": 339,
+  "new_certified": 0,
+  "prior_source_provisional_type": {
+    "unresolved": 7632,
+    "movable_object_named": 682,
+    "floor_overlay": 1864,
+    "solid_object_unknown": 436,
+    "named_object_unspecified": 1195,
+    "bed": 252,
+    "container_object": 478,
+    "table_surface": 167,
+    "door_leaf": 45,
+    "structural_wall_segment": 3145,
+    "attached_wall_object": 865,
+    "wall_overlay": 1248,
+    "wall_window_opening": 2860,
+    "wall_door_opening": 611,
+    "": 957,
+    "door_frame": 1,
+    "attached_surface_object_unspecified": 2494,
+    "window_leaf": 60
+  },
+  "prior_catalog_visual_type": {
+    "": 24992
+  },
+  "storage": "Full v31 joined historical rows extracted into local deliverable v31_visual_knowledge.jsonl.gz; only summary persisted here. D01/v31_key_crosswalk.json provides key index.",
+  "limits": "No re-opening of actual contact sheets; no newly certified meanings."
+}
