@@ -1,0 +1,2975 @@
+{
+  "SOURCE:FUR-C59086D985C8D308": {
+    "name": "Antique Outdoor Lamp",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "검정 외부 벽부등",
+          "tile_keys": [
+            "lighting_outdoor_01/26"
+          ]
+        },
+        {
+          "verbatim": "검은 벽부착 랜턴 조명",
+          "tile_keys": [
+            "lighting_outdoor_01/27"
+          ]
+        },
+        {
+          "verbatim": "실외 벽부착 랜턴",
+          "tile_keys": [
+            "lighting_outdoor_01/30"
+          ]
+        },
+        {
+          "verbatim": "실외 조명·가로등",
+          "tile_keys": [
+            "lighting_outdoor_01/31"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "A 원본에서 작은 검은 외벽용 랜턴 모양 등과 벽면 부착대다 B는 해당 TMX 좌표 주변 같은 층 5×5 근사 조립, C는 동일 레이어 대상 1건 제거, D는 다른 실제 사용 위치. B-C 721픽셀 변화.",
+          "tile_keys": [
+            "lighting_outdoor_01/26"
+          ]
+        },
+        {
+          "verbatim": "A 원본에서 검은 사각 램프와 작은 돌출형 벽걸이 브래킷이 보인다 B는 해당 TMX 좌표 주변 같은 층 5×5 근사 조립, C는 동일 레이어 대상 1건 제거, D는 다른 실제 사용 위치. B-C 700픽셀 변화.",
+          "tile_keys": [
+            "lighting_outdoor_01/27"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 벽에 붙은 검은 금속 등기구로 아래에 등갓. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 689픽셀. D는 다른 위치 없어 안내판 표시.",
+          "tile_keys": [
+            "lighting_outdoor_01/30"
+          ]
+        },
+        {
+          "verbatim": "A에서 벽에 걸린 검은 전통 외부 랜턴 형태 형태를 확인함. B는 원본 TMX 동일 층 주변 5×5 배치, C는 해당 레이어의 대상 배치 1건만 제외한 장면으로 0픽셀 변화가 계산됨. D는 실제 다른 사용 위치로 별도 확인함. B 장면에 원본 스프라이트 누락 1건이 있어 일부 맥락 불완전.",
+          "tile_keys": [
+            "lighting_outdoor_01/31"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "건물 내외벽 개구부·장식·연결 구조",
+          "tile_keys": [
+            "lighting_outdoor_01/26",
+            "lighting_outdoor_01/27"
+          ]
+        },
+        {
+          "verbatim": "내외벽 패널·개구부·모서리 이음",
+          "tile_keys": [
+            "lighting_outdoor_01/30"
+          ]
+        },
+        {
+          "verbatim": "가로등 마스트·벽부등 브래킷",
+          "tile_keys": [
+            "lighting_outdoor_01/31"
+          ]
+        },
+        {
+          "verbatim": "벽면의 단일 패널·개구부·장식 부품",
+          "tile_keys": [
+            "lighting_outdoor_01/31"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "금속·유리",
+          "tile_keys": [
+            "lighting_outdoor_01/31"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [],
+    "measurements": {
+      "lighting_outdoor_01/26": {
+        "path": "Tiles/2x/lighting_outdoor_01.png",
+        "blob_sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+        "crop_xywh": [
+          256,
+          768,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 721,
+        "alpha_ge128_pixels": 584,
+        "alpha_nonzero_bbox_xyxy": [
+          68,
+          54,
+          95,
+          110
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          68,
+          54,
+          94,
+          98
+        ],
+        "bbox_width_height_ratio": 0.482143,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "lighting_outdoor_01/27": {
+        "path": "Tiles/2x/lighting_outdoor_01.png",
+        "blob_sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+        "crop_xywh": [
+          384,
+          768,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 709,
+        "alpha_ge128_pixels": 584,
+        "alpha_nonzero_bbox_xyxy": [
+          29,
+          54,
+          56,
+          112
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          30,
+          54,
+          56,
+          98
+        ],
+        "bbox_width_height_ratio": 0.465517,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "lighting_outdoor_01/30": {
+        "path": "Tiles/2x/lighting_outdoor_01.png",
+        "blob_sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+        "crop_xywh": [
+          768,
+          768,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 691,
+        "alpha_ge128_pixels": 614,
+        "alpha_nonzero_bbox_xyxy": [
+          23,
+          79,
+          44,
+          132
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          23,
+          79,
+          43,
+          131
+        ],
+        "bbox_width_height_ratio": 0.396226,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "lighting_outdoor_01/31": {
+        "path": "Tiles/2x/lighting_outdoor_01.png",
+        "blob_sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+        "crop_xywh": [
+          896,
+          768,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 691,
+        "alpha_ge128_pixels": 614,
+        "alpha_nonzero_bbox_xyxy": [
+          78,
+          78,
+          99,
+          131
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          79,
+          78,
+          99,
+          130
+        ],
+        "bbox_width_height_ratio": 0.396226,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": {
+      "id": "SOURCE:FUR-C59086D985C8D308",
+      "name": "Antique Outdoor Lamp",
+      "sheet": "lighting_outdoor_01",
+      "sha": "cd856d22e2eea7fcbd0991dbd5b7ba36413153e5",
+      "ids": [
+        26,
+        27,
+        30,
+        31
+      ],
+      "description": "검은색 벽부형 소형 등기구. 위아래가 좁아지는 등불 외곽과 가로·세로 프레임, 벽면 쪽 짧은 지지구조가 보임.",
+      "parts": [
+        {
+          "part_id": "housing",
+          "name": "등불 외곽",
+          "shape": "세로로 긴 각진 등불, 상단 작은 돌출 캡",
+          "relative_proportion": "등기구 외형 대부분",
+          "depicted_material": "검은 금속 인상"
+        },
+        {
+          "part_id": "cage",
+          "name": "외곽 프레임",
+          "shape": "여러 가로대 및 세로대가 밝은 내부 면을 구획",
+          "relative_proportion": "등불 외곽에 붙은 얇은 선",
+          "depicted_material": "짙은 회색/검은색"
+        },
+        {
+          "part_id": "mount",
+          "name": "벽부 브래킷",
+          "shape": "등불 뒤쪽에서 꺾여 벽 방향으로 이어지는 짧은 부재",
+          "relative_proportion": "등불 본체보다 작고 가늘다",
+          "depicted_material": "검은 금속 인상"
+        },
+        {
+          "part_id": "inner",
+          "name": "내부 밝은 면",
+          "shape": "프레임 사이 밝은 회색 면",
+          "relative_proportion": "외곽 프레임 내부",
+          "depicted_material": "유리 가능성은 추론, 투명도·발광 미확인"
+        }
+      ],
+      "surface": "검은 윤곽과 작은 회색 하이라이트, 프레임 사이 명암 대비. 실제 점등 상태와 광택은 미확인.",
+      "path": "Tiles/2x/lighting_outdoor_01.png",
+      "crop_rects": [
+        {
+          "key": "lighting_outdoor_01/26",
+          "xywh": [
+            256,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/27",
+          "xywh": [
+            384,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/30",
+          "xywh": [
+            768,
+            768,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "lighting_outdoor_01/31",
+          "xywh": [
+            896,
+            768,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0062": {
+    "name": "Washing Machine",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "상부 투입식 세탁기 후보",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "세탁기·세탁 설비",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "크림색 흰 세탁기 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "소형 세탁·세척기 몸체 후보",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "흰색 세탁기·건조기 형태 장치",
+          "tile_keys": [
+            "appliances_laundry_01/7"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "투입구·상판·측면 또는 설비 본체",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "세탁 기기 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6",
+            "appliances_laundry_01/7"
+          ]
+        },
+        {
+          "verbatim": "가정용 세탁기/가전 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "금속·플라스틱",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "도장 금속·합성재",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "흰 가전 상부 검정 조작판과 덮개",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "흰 직육면체 가전의 상부 뚜껑 또는 후면 조작 패널",
+          "tile_keys": [
+            "appliances_laundry_01/6",
+            "appliances_laundry_01/7"
+          ]
+        },
+        {
+          "verbatim": "하얀 사각 가전 본체 상단에 기계 뚜껑과 옆 배수 호스가 보이고 가정용 설비 옆에 배치",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "A 원본은 밝은 미색·회색의 높은 가전 직육면체로 위쪽 뚜껑이 보임",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "미색의 낮은 네모 몸체, 윗판에 둥근 테두리와 한쪽 옆의 짙은 굽은 호스",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F15_orientation_candidate": [
+        {
+          "verbatim": "unverified",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "appliances_laundry_01/4",
+      "appliances_laundry_01/5",
+      "appliances_laundry_01/6",
+      "appliances_laundry_01/7"
+    ],
+    "measurements": {
+      "appliances_laundry_01/4": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          512,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9429,
+        "alpha_ge128_pixels": 8949,
+        "alpha_nonzero_bbox_xyxy": [
+          23,
+          119,
+          117,
+          245
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          24,
+          119,
+          116,
+          244
+        ],
+        "bbox_width_height_ratio": 0.746032,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/5": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          640,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9415,
+        "alpha_ge128_pixels": 8922,
+        "alpha_nonzero_bbox_xyxy": [
+          9,
+          119,
+          103,
+          246
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          10,
+          119,
+          102,
+          244
+        ],
+        "bbox_width_height_ratio": 0.740157,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/6": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          768,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 8812,
+        "alpha_ge128_pixels": 8308,
+        "alpha_nonzero_bbox_xyxy": [
+          8,
+          133,
+          105,
+          249
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          12,
+          135,
+          104,
+          248
+        ],
+        "bbox_width_height_ratio": 0.836207,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/7": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          896,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 8773,
+        "alpha_ge128_pixels": 8306,
+        "alpha_nonzero_bbox_xyxy": [
+          21,
+          133,
+          118,
+          249
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          22,
+          135,
+          114,
+          248
+        ],
+        "bbox_width_height_ratio": 0.836207,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0085": {
+    "name": "White Sink",
+    "historical_field_values": {
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "밝은 회색 또는 베이지색 얕은 둥근 세면기와 작은 수도꼭지",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        },
+        {
+          "verbatim": "작고 얕은 흰색 그릇형 받침 위 갈색 점 또는 수전형 작은 돌출",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        },
+        {
+          "verbatim": "A에 타원형 흰 세면대와 뒤쪽 금속 수전, 좌우 손잡이가 보인다. B 욕실의 세면대가 C에서 빠지며 D 다른 욕실의 세면대 상부에도 같은 외형이 나타난다.",
+          "tile_keys": [
+            "fixtures_sinks_01/1"
+          ]
+        },
+        {
+          "verbatim": "A에 얕은 타원형 흰 세면대와 중앙 수도꼭지, 양쪽 손잡이가 다른 방향으로 놓인다. B 분홍 타일 욕실에서 일부가 가려지지만 C 제거 시 변화가 있으며 D 욕실에 유사한 세면대가 반복된다.",
+          "tile_keys": [
+            "fixtures_sinks_01/2"
+          ]
+        },
+        {
+          "verbatim": "A에 작은 흰 타원 세면대와 금속 수전이 사선으로 보인다. B는 벽과 욕조 뒤로 가려져 C 제거 변화가 186픽셀로 작고 D 욕실에서도 가구와 겹친다.",
+          "tile_keys": [
+            "fixtures_sinks_01/3"
+          ]
+        }
+      ],
+      "F20_identity_candidate": [
+        {
+          "verbatim": "작은 위생도기 세면대",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        },
+        {
+          "verbatim": "흰색 타원형 세면대와 금속 수전",
+          "tile_keys": [
+            "fixtures_sinks_01/1"
+          ]
+        },
+        {
+          "verbatim": "흰색 타원형 세면대의 다른 방향",
+          "tile_keys": [
+            "fixtures_sinks_01/2"
+          ]
+        },
+        {
+          "verbatim": "흰색 소형 세면대와 수전",
+          "tile_keys": [
+            "fixtures_sinks_01/3"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "세면대 그릇·수전",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        },
+        {
+          "verbatim": "세면대 본체와 수전이 한 타일에 표현됨",
+          "tile_keys": [
+            "fixtures_sinks_01/1"
+          ]
+        },
+        {
+          "verbatim": "세면대·수전 방향별 조각",
+          "tile_keys": [
+            "fixtures_sinks_01/2"
+          ]
+        },
+        {
+          "verbatim": "가림이 큰 세면대 방향별 타일",
+          "tile_keys": [
+            "fixtures_sinks_01/3"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "도자기/금속",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        }
+      ],
+      "F15_orientation_candidate": [
+        {
+          "verbatim": "unverified",
+          "tile_keys": [
+            "fixtures_sinks_01/0"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "fixtures_sinks_01/0",
+      "fixtures_sinks_01/1",
+      "fixtures_sinks_01/2",
+      "fixtures_sinks_01/3"
+    ],
+    "measurements": {
+      "fixtures_sinks_01/0": {
+        "path": "Tiles/2x/fixtures_sinks_01.png",
+        "blob_sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+        "crop_xywh": [
+          0,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 1779,
+        "alpha_ge128_pixels": 1611,
+        "alpha_nonzero_bbox_xyxy": [
+          17,
+          142,
+          86,
+          181
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          17,
+          142,
+          86,
+          179
+        ],
+        "bbox_width_height_ratio": 1.769231,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_sinks_01/1": {
+        "path": "Tiles/2x/fixtures_sinks_01.png",
+        "blob_sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+        "crop_xywh": [
+          128,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 1904,
+        "alpha_ge128_pixels": 1720,
+        "alpha_nonzero_bbox_xyxy": [
+          1,
+          126,
+          90,
+          169
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          21,
+          127,
+          89,
+          168
+        ],
+        "bbox_width_height_ratio": 2.069767,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_sinks_01/2": {
+        "path": "Tiles/2x/fixtures_sinks_01.png",
+        "blob_sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+        "crop_xywh": [
+          256,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 1893,
+        "alpha_ge128_pixels": 1720,
+        "alpha_nonzero_bbox_xyxy": [
+          37,
+          127,
+          108,
+          170
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          38,
+          128,
+          106,
+          169
+        ],
+        "bbox_width_height_ratio": 1.651163,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_sinks_01/3": {
+        "path": "Tiles/2x/fixtures_sinks_01.png",
+        "blob_sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+        "crop_xywh": [
+          384,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 1776,
+        "alpha_ge128_pixels": 1611,
+        "alpha_nonzero_bbox_xyxy": [
+          42,
+          142,
+          111,
+          181
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          42,
+          142,
+          111,
+          179
+        ],
+        "bbox_width_height_ratio": 1.769231,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": {
+      "id": "WIKI:PZW-0085",
+      "name": "White Sink",
+      "sheet": "fixtures_sinks_01",
+      "sha": "89557f9c2061cd26f49bb12a9e88d94d7e140ade",
+      "ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "description": "밝은 회백색의 낮은 매립형 세면대. 타원에 가까운 내부 수조와 두꺼운 둥근 테두리, 뒤쪽 작은 수도꼭지와 양옆 조작부가 보임. 독립 받침대는 이 슬롯들에서 보이지 않음.",
+      "parts": [
+        {
+          "part_id": "basin",
+          "name": "수조",
+          "shape": "타원형에 가까운 오목한 그릇, 안쪽의 회색 음영",
+          "relative_proportion": "가구의 대부분을 차지",
+          "depicted_material": "백색 도기 인상; 실제 물성 미확인"
+        },
+        {
+          "part_id": "rim",
+          "name": "테두리",
+          "shape": "둥근 모서리의 넓고 낮은 테두리",
+          "relative_proportion": "수조 둘레, 수전보다 낮음",
+          "depicted_material": "밝은 회백색"
+        },
+        {
+          "part_id": "faucet",
+          "name": "수전",
+          "shape": "짧게 돌출된 굽은 형태",
+          "relative_proportion": "수조 폭에 비해 작음",
+          "depicted_material": "회색 금속 인상"
+        },
+        {
+          "part_id": "controls",
+          "name": "조작부",
+          "shape": "수전 좌우 작은 돌출부",
+          "relative_proportion": "수전보다 낮고 작음",
+          "depicted_material": "회색 금속 인상"
+        }
+      ],
+      "surface": "밝은 테두리, 어두운 안쪽 음영, 밑부분 검은 경계. 투영과 렌더 마스크를 실제 물체 표면으로 단정하지 않음.",
+      "path": "Tiles/2x/fixtures_sinks_01.png",
+      "crop_rects": [
+        {
+          "key": "fixtures_sinks_01/0",
+          "xywh": [
+            0,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/1",
+          "xywh": [
+            128,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/2",
+          "xywh": [
+            256,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_sinks_01/3",
+          "xywh": [
+            384,
+            0,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0097": {
+    "name": "White Toilet",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "좌향 수세식 변기",
+          "tile_keys": [
+            "fixtures_bathroom_01/0"
+          ]
+        },
+        {
+          "verbatim": "우향 수세식 변기",
+          "tile_keys": [
+            "fixtures_bathroom_01/1"
+          ]
+        },
+        {
+          "verbatim": "좌변기",
+          "tile_keys": [
+            "fixtures_bathroom_01/2"
+          ]
+        },
+        {
+          "verbatim": "화장실 위생기구",
+          "tile_keys": [
+            "fixtures_bathroom_01/2"
+          ]
+        },
+        {
+          "verbatim": "흰색 수세식 변기",
+          "tile_keys": [
+            "fixtures_bathroom_01/3"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "흰색 변기 수조와 타원형 좌석, 아래 받침과 회색 그림자",
+          "tile_keys": [
+            "fixtures_bathroom_01/0"
+          ]
+        },
+        {
+          "verbatim": "흰 수조와 열린 타원 좌변기, 반대 방향의 배치",
+          "tile_keys": [
+            "fixtures_bathroom_01/1"
+          ]
+        },
+        {
+          "verbatim": "흰 둥근 변기 좌석과 뒤편 사각 수조",
+          "tile_keys": [
+            "fixtures_bathroom_01/2"
+          ]
+        },
+        {
+          "verbatim": "흰색 물탱크와 둥근 변기가 하나의 모습으로 보임",
+          "tile_keys": [
+            "fixtures_bathroom_01/3"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "변기 본체",
+          "tile_keys": [
+            "fixtures_bathroom_01/0"
+          ]
+        },
+        {
+          "verbatim": "변기 방향 변형",
+          "tile_keys": [
+            "fixtures_bathroom_01/1"
+          ]
+        },
+        {
+          "verbatim": "변기·소변기·세면대·칸막이 부품",
+          "tile_keys": [
+            "fixtures_bathroom_01/2"
+          ]
+        },
+        {
+          "verbatim": "toilet",
+          "tile_keys": [
+            "fixtures_bathroom_01/3"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "흰 도기색",
+          "tile_keys": [
+            "fixtures_bathroom_01/0",
+            "fixtures_bathroom_01/1"
+          ]
+        },
+        {
+          "verbatim": "도기·금속",
+          "tile_keys": [
+            "fixtures_bathroom_01/2"
+          ]
+        }
+      ],
+      "F15_orientation_candidate": [
+        {
+          "verbatim": "not_verified",
+          "tile_keys": [
+            "fixtures_bathroom_01/0",
+            "fixtures_bathroom_01/1"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "fixtures_bathroom_01/0",
+      "fixtures_bathroom_01/1",
+      "fixtures_bathroom_01/2",
+      "fixtures_bathroom_01/3"
+    ],
+    "measurements": {
+      "fixtures_bathroom_01/0": {
+        "path": "Tiles/2x/fixtures_bathroom_01.png",
+        "blob_sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+        "crop_xywh": [
+          0,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 5371,
+        "alpha_ge128_pixels": 5086,
+        "alpha_nonzero_bbox_xyxy": [
+          28,
+          128,
+          105,
+          238
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          28,
+          129,
+          104,
+          236
+        ],
+        "bbox_width_height_ratio": 0.7,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_bathroom_01/1": {
+        "path": "Tiles/2x/fixtures_bathroom_01.png",
+        "blob_sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+        "crop_xywh": [
+          128,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 5410,
+        "alpha_ge128_pixels": 5094,
+        "alpha_nonzero_bbox_xyxy": [
+          21,
+          128,
+          116,
+          238
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          22,
+          129,
+          100,
+          236
+        ],
+        "bbox_width_height_ratio": 0.863636,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_bathroom_01/2": {
+        "path": "Tiles/2x/fixtures_bathroom_01.png",
+        "blob_sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+        "crop_xywh": [
+          256,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4870,
+        "alpha_ge128_pixels": 4594,
+        "alpha_nonzero_bbox_xyxy": [
+          33,
+          149,
+          115,
+          239
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          34,
+          150,
+          115,
+          239
+        ],
+        "bbox_width_height_ratio": 0.911111,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "fixtures_bathroom_01/3": {
+        "path": "Tiles/2x/fixtures_bathroom_01.png",
+        "blob_sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+        "crop_xywh": [
+          384,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4896,
+        "alpha_ge128_pixels": 4644,
+        "alpha_nonzero_bbox_xyxy": [
+          11,
+          149,
+          93,
+          241
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          11,
+          150,
+          92,
+          241
+        ],
+        "bbox_width_height_ratio": 0.891304,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": {
+      "id": "WIKI:PZW-0097",
+      "name": "White Toilet",
+      "sheet": "fixtures_bathroom_01",
+      "sha": "5245197115e1a18df60b984e7827c08b43d356ce",
+      "ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "description": "뒤쪽 높은 직사각형 물탱크와 둥근 변기 볼, 아래쪽 굵은 받침 구조. 물탱크 상단 덮개 윤곽과 좌판 가장자리가 구분됨. 원본에 짙은 배경·마스크 형상이 함께 존재.",
+      "parts": [
+        {
+          "part_id": "tank",
+          "name": "물탱크",
+          "shape": "모서리가 완만한 직육면체, 상단 덮개 단차",
+          "relative_proportion": "볼 뒤에서 위로 크게 돌출",
+          "depicted_material": "백색 도기 인상"
+        },
+        {
+          "part_id": "bowl",
+          "name": "변기 볼",
+          "shape": "타원형 개구부와 곡면 외벽",
+          "relative_proportion": "탱크 앞쪽, 폭이 넓음",
+          "depicted_material": "회백색 도기 인상"
+        },
+        {
+          "part_id": "seat",
+          "name": "좌판 테두리",
+          "shape": "볼 상단의 둥근 고리형 윤곽",
+          "relative_proportion": "볼보다 얇음",
+          "depicted_material": "밝은 백색; 재질 미확인"
+        },
+        {
+          "part_id": "base",
+          "name": "하부 받침",
+          "shape": "아래로 좁아졌다 넓어지는 지지부",
+          "relative_proportion": "볼 아래의 낮은 굵은 부재",
+          "depicted_material": "회백색, 하부 갈색 흔적"
+        }
+      ],
+      "surface": "밝은 상단과 어두운 곡면 음영, 하단의 갈색 얼룩 표현. 배경 마스크와 바닥 그림자는 물리 부품으로 보지 않음.",
+      "path": "Tiles/2x/fixtures_bathroom_01.png",
+      "crop_rects": [
+        {
+          "key": "fixtures_bathroom_01/0",
+          "xywh": [
+            0,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/1",
+          "xywh": [
+            128,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/2",
+          "xywh": [
+            256,
+            0,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "fixtures_bathroom_01/3",
+          "xywh": [
+            384,
+            0,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0118": {
+    "name": "Blue Bed",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "갈색 나무 프레임과 파란 매트리스의 침대 머리맡 조각",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "침대·침구",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        },
+        {
+          "verbatim": "목재 침대와 푸른 매트리스",
+          "tile_keys": [
+            "furniture_bedding_01/76"
+          ]
+        },
+        {
+          "verbatim": "푸른 매트리스가 있는 낮은 침대",
+          "tile_keys": [
+            "furniture_bedding_01/77"
+          ]
+        },
+        {
+          "verbatim": "파란 매트리스가 있는 목재 침대 끝판",
+          "tile_keys": [
+            "furniture_bedding_01/78"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "A에는 갈색 목재 세로 머리판, 파란 매트리스 표면과 나무 다리 한쪽이 보인다. B-C 비교에서 해당 침대 조각이 제거되며 D에서는 파란 침구의 작은 침대와 연결된다.",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "A에는 파란 직사각형 매트리스와 낮은 갈색 나무 받침, 한쪽 다리 및 그림자가 보인다. D에는 같은 색의 침대가 있지만 B와 C의 픽셀 변화가 0이라 첫 배치에서 정확히 어떤 조각인지 가려져 있다.",
+          "tile_keys": [
+            "furniture_bedding_01/11"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 갈색 원목 침대 받침 위 파란 매트리스와 네 모서리 기둥이 보임. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 9712픽셀. D는 다른 위치 없어 안내판 표시.",
+          "tile_keys": [
+            "furniture_bedding_01/76"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 파란색 두꺼운 매트리스가 높고 짧은 갈색 침대 프레임 위에 놓임. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 6760픽셀. D는 다른 위치 없어 안내판 표시.",
+          "tile_keys": [
+            "furniture_bedding_01/77"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 청회색 매트리스와 원목 프레임의 짧은 발판이 보이는 한쪽 침대끝. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 3942픽셀. D는 다른 실제 근접 위치, 독립 현장 아님.",
+          "tile_keys": [
+            "furniture_bedding_01/78"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "단인용 침대의 헤드보드와 매트리스 앞부분",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "매트리스·이불·베개·침대틀의 일부",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        },
+        {
+          "verbatim": "파란 매트리스가 있는 침대의 분할 조각; B-C 가림으로 배치 역할 보류",
+          "tile_keys": [
+            "furniture_bedding_01/11"
+          ]
+        },
+        {
+          "verbatim": "개별 사물 또는 관련 부품",
+          "tile_keys": [
+            "furniture_bedding_01/76",
+            "furniture_bedding_01/77",
+            "furniture_bedding_01/78",
+            "furniture_bedding_01/79"
+          ]
+        },
+        {
+          "verbatim": "단일 사물 또는 분리된 연결 요소",
+          "tile_keys": [
+            "furniture_bedding_01/8"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "직물·목재",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "furniture_bedding_01/10",
+      "furniture_bedding_01/11",
+      "furniture_bedding_01/76",
+      "furniture_bedding_01/77",
+      "furniture_bedding_01/78",
+      "furniture_bedding_01/79",
+      "furniture_bedding_01/8",
+      "furniture_bedding_01/9"
+    ],
+    "measurements": {
+      "furniture_bedding_01/10": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          256,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9664,
+        "alpha_ge128_pixels": 8266,
+        "alpha_nonzero_bbox_xyxy": [
+          3,
+          102,
+          124,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          6,
+          102,
+          124,
+          235
+        ],
+        "bbox_width_height_ratio": 0.79085,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/11": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          384,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9703,
+        "alpha_ge128_pixels": 7634,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          139,
+          121,
+          253
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          0,
+          140,
+          120,
+          251
+        ],
+        "bbox_width_height_ratio": 1.061404,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/76": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          512,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10665,
+        "alpha_ge128_pixels": 8671,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          135,
+          128,
+          254
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          5,
+          135,
+          128,
+          252
+        ],
+        "bbox_width_height_ratio": 1.07563,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/77": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          640,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 6799,
+        "alpha_ge128_pixels": 5360,
+        "alpha_nonzero_bbox_xyxy": [
+          2,
+          144,
+          123,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          2,
+          145,
+          118,
+          234
+        ],
+        "bbox_width_height_ratio": 1.09009,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/78": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          768,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 7008,
+        "alpha_ge128_pixels": 5693,
+        "alpha_nonzero_bbox_xyxy": [
+          1,
+          97,
+          124,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          4,
+          146,
+          124,
+          237
+        ],
+        "bbox_width_height_ratio": 0.778481,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/79": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          896,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10308,
+        "alpha_ge128_pixels": 8348,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          132,
+          121,
+          254
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          0,
+          132,
+          117,
+          252
+        ],
+        "bbox_width_height_ratio": 0.991803,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/8": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          0,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9893,
+        "alpha_ge128_pixels": 7822,
+        "alpha_nonzero_bbox_xyxy": [
+          5,
+          139,
+          128,
+          253
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          6,
+          139,
+          128,
+          251
+        ],
+        "bbox_width_height_ratio": 1.078947,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/9": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          128,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9499,
+        "alpha_ge128_pixels": 8077,
+        "alpha_nonzero_bbox_xyxy": [
+          2,
+          102,
+          123,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          4,
+          102,
+          120,
+          234
+        ],
+        "bbox_width_height_ratio": 0.79085,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0150": {
+    "name": "Green Dinner Chair",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "연녹색 좌석이 있는 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "녹색 좌판의 목재 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "녹색 쿠션의 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "목제 식탁 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/58"
+          ]
+        },
+        {
+          "verbatim": "녹색 좌석의 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "갈색 세로 등받이에 가느다란 살, 연녹색 좌석 쿠션",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "나무 세로 등받이와 녹색 쿠션 좌판, 다리 넷인 한 자리 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "가는 목재 세로살 등받이와 녹색 방석 좌판 및 네 다리",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "연갈색 나무 4개 다리와 세로살 등받이, 작은 쿠션",
+          "tile_keys": [
+            "furniture_seating_indoor_01/58"
+          ]
+        },
+        {
+          "verbatim": "목재 등받이와 연녹색 쿠션 좌석, 다리",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F07_F18_relationship_candidate": [
+        {
+          "verbatim": "independent_furniture",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56",
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "단일 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "단일 좌석",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "방향 변형 좌석",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "목재/직물 추정",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "목재·직물 추정",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57",
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "furniture_seating_indoor_01/56",
+      "furniture_seating_indoor_01/57",
+      "furniture_seating_indoor_01/58",
+      "furniture_seating_indoor_01/59"
+    ],
+    "measurements": {
+      "furniture_seating_indoor_01/56": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          0,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4498,
+        "alpha_ge128_pixels": 3172,
+        "alpha_nonzero_bbox_xyxy": [
+          28,
+          128,
+          100,
+          243
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          35,
+          128,
+          94,
+          239
+        ],
+        "bbox_width_height_ratio": 0.626087,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/57": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          128,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4480,
+        "alpha_ge128_pixels": 3164,
+        "alpha_nonzero_bbox_xyxy": [
+          26,
+          128,
+          98,
+          243
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          31,
+          128,
+          90,
+          239
+        ],
+        "bbox_width_height_ratio": 0.626087,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/58": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          256,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4217,
+        "alpha_ge128_pixels": 2983,
+        "alpha_nonzero_bbox_xyxy": [
+          30,
+          140,
+          102,
+          242
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          34,
+          141,
+          95,
+          239
+        ],
+        "bbox_width_height_ratio": 0.705882,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/59": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          384,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4237,
+        "alpha_ge128_pixels": 2895,
+        "alpha_nonzero_bbox_xyxy": [
+          29,
+          38,
+          101,
+          242
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          35,
+          141,
+          96,
+          238
+        ],
+        "bbox_width_height_ratio": 0.352941,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": []
+  },
+  "WIKI:PZW-0496": {
+    "name": "Wooden Crate",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "목재 운송 상자",
+          "tile_keys": [
+            "carpentry_01/16"
+          ]
+        },
+        {
+          "verbatim": "거친 갈색 목재 보관 상자",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        },
+        {
+          "verbatim": "목재 운반 상자/나무 크레이트",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "판재로 만든 정육면체 상자, 금속 모서리",
+          "tile_keys": [
+            "carpentry_01/16"
+          ]
+        },
+        {
+          "verbatim": "널판과 대각 보강 띠로 만든 낮은 보관상자가 작업장 바닥에 놓임",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        },
+        {
+          "verbatim": "원본 A는 작은 목재 박스형 부속으로 보이나 기능 미확정",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        },
+        {
+          "verbatim": "A 원본은 네모난 목재 상자, 윗면 나무 널판과 금속 모서리 고정대가 보임",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "나무상자 혹은 나무 작업 좌대",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "목재",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        }
+      ],
+      "F15_orientation_candidate": [
+        {
+          "verbatim": "unverified",
+          "tile_keys": [
+            "carpentry_01/19"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "carpentry_01/16",
+      "carpentry_01/19"
+    ],
+    "measurements": {
+      "carpentry_01/16": {
+        "path": "Tiles/2x/carpentry_01.png",
+        "blob_sha": "00522be0a3a139412b0465186f8bc19b910c8e3c",
+        "crop_xywh": [
+          0,
+          512,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10470,
+        "alpha_ge128_pixels": 10246,
+        "alpha_nonzero_bbox_xyxy": [
+          8,
+          131,
+          118,
+          254
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          9,
+          132,
+          117,
+          252
+        ],
+        "bbox_width_height_ratio": 0.894309,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "carpentry_01/19": {
+        "path": "Tiles/2x/carpentry_01.png",
+        "blob_sha": "00522be0a3a139412b0465186f8bc19b910c8e3c",
+        "crop_xywh": [
+          384,
+          512,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10389,
+        "alpha_ge128_pixels": 10051,
+        "alpha_nonzero_bbox_xyxy": [
+          5,
+          131,
+          118,
+          253
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          8,
+          132,
+          116,
+          251
+        ],
+        "bbox_width_height_ratio": 0.92623,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": {
+      "id": "WIKI:PZW-0496",
+      "name": "Wooden Crate",
+      "sheet": "carpentry_01",
+      "sha": "00522be0a3a139412b0465186f8bc19b910c8e3c",
+      "ids": [
+        16,
+        19
+      ],
+      "description": "갈색 판재로 이루어진 상자. /16은 비교적 가지런한 상판과 밝은 회색 모서리 보강부, /19는 불균일한 거친 판재와 어두운 틈·보강 테두리가 보인다. 동일 가구 후보의 외형 차이이며 회전/제작 등급/상태 관계 미확정.",
+      "parts": [
+        {
+          "part_id": "top",
+          "name": "상판",
+          "shape": "여러 판재가 나란히 놓인 사각 상부",
+          "relative_proportion": "전체 폭 대부분; 두께는 옆판 높이보다 작음",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "sides",
+          "name": "옆판",
+          "shape": "수직 판재와 어두운 접합선",
+          "relative_proportion": "상자 높이 대부분",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "frame",
+          "name": "둘레 보강",
+          "shape": "각 모서리와 상하 가장자리의 두꺼운 직선 부재",
+          "relative_proportion": "판재보다 좁은 띠",
+          "depicted_material": "갈색 목재 표현"
+        },
+        {
+          "part_id": "corner",
+          "name": "모서리 보강 표현",
+          "shape": "/16 밝은 회색 모서리 조각, /19에서는 같은 밝은 조각이 뚜렷하지 않음",
+          "relative_proportion": "전체 상자 대비 작음",
+          "depicted_material": "/16 금속 인상; 실제 재료 미확인"
+        }
+      ],
+      "surface": "나뭇결을 연상시키는 방향성 선, 판재 사이 어두운 틈, /19의 거칠고 불균일한 색. 아래 검은 픽셀은 그림자/마스크 가능성.",
+      "path": "Tiles/2x/carpentry_01.png",
+      "crop_rects": [
+        {
+          "key": "carpentry_01/16",
+          "xywh": [
+            0,
+            512,
+            128,
+            256
+          ]
+        },
+        {
+          "key": "carpentry_01/19",
+          "xywh": [
+            384,
+            512,
+            128,
+            256
+          ]
+        }
+      ]
+    },
+    "archive_image_refs": []
+  },
+  "RW-029": {
+    "name": "Blue Bed",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "갈색 나무 프레임과 파란 매트리스의 침대 머리맡 조각",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "침대·침구",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        },
+        {
+          "verbatim": "목재 침대와 푸른 매트리스",
+          "tile_keys": [
+            "furniture_bedding_01/76"
+          ]
+        },
+        {
+          "verbatim": "푸른 매트리스가 있는 낮은 침대",
+          "tile_keys": [
+            "furniture_bedding_01/77"
+          ]
+        },
+        {
+          "verbatim": "파란 매트리스가 있는 목재 침대 끝판",
+          "tile_keys": [
+            "furniture_bedding_01/78"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "A에는 갈색 목재 세로 머리판, 파란 매트리스 표면과 나무 다리 한쪽이 보인다. B-C 비교에서 해당 침대 조각이 제거되며 D에서는 파란 침구의 작은 침대와 연결된다.",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "A에는 파란 직사각형 매트리스와 낮은 갈색 나무 받침, 한쪽 다리 및 그림자가 보인다. D에는 같은 색의 침대가 있지만 B와 C의 픽셀 변화가 0이라 첫 배치에서 정확히 어떤 조각인지 가려져 있다.",
+          "tile_keys": [
+            "furniture_bedding_01/11"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 갈색 원목 침대 받침 위 파란 매트리스와 네 모서리 기둥이 보임. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 9712픽셀. D는 다른 위치 없어 안내판 표시.",
+          "tile_keys": [
+            "furniture_bedding_01/76"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 파란색 두꺼운 매트리스가 높고 짧은 갈색 침대 프레임 위에 놓임. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 6760픽셀. D는 다른 위치 없어 안내판 표시.",
+          "tile_keys": [
+            "furniture_bedding_01/77"
+          ]
+        },
+        {
+          "verbatim": "A 실제 원본에서 청회색 매트리스와 원목 프레임의 짧은 발판이 보이는 한쪽 침대끝. B는 TMX 같은 층 주변 5×5 근사 조립, C는 동일 레이어 단일 배치 제거. B-C 변화 3942픽셀. D는 다른 실제 근접 위치, 독립 현장 아님.",
+          "tile_keys": [
+            "furniture_bedding_01/78"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "단인용 침대의 헤드보드와 매트리스 앞부분",
+          "tile_keys": [
+            "furniture_bedding_01/10"
+          ]
+        },
+        {
+          "verbatim": "매트리스·이불·베개·침대틀의 일부",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        },
+        {
+          "verbatim": "파란 매트리스가 있는 침대의 분할 조각; B-C 가림으로 배치 역할 보류",
+          "tile_keys": [
+            "furniture_bedding_01/11"
+          ]
+        },
+        {
+          "verbatim": "개별 사물 또는 관련 부품",
+          "tile_keys": [
+            "furniture_bedding_01/76",
+            "furniture_bedding_01/77",
+            "furniture_bedding_01/78",
+            "furniture_bedding_01/79"
+          ]
+        },
+        {
+          "verbatim": "단일 사물 또는 분리된 연결 요소",
+          "tile_keys": [
+            "furniture_bedding_01/8"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "직물·목재",
+          "tile_keys": [
+            "furniture_bedding_01/11",
+            "furniture_bedding_01/8"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "furniture_bedding_01/10",
+      "furniture_bedding_01/11",
+      "furniture_bedding_01/76",
+      "furniture_bedding_01/77",
+      "furniture_bedding_01/78",
+      "furniture_bedding_01/79",
+      "furniture_bedding_01/8",
+      "furniture_bedding_01/9"
+    ],
+    "measurements": {
+      "furniture_bedding_01/10": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          256,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9664,
+        "alpha_ge128_pixels": 8266,
+        "alpha_nonzero_bbox_xyxy": [
+          3,
+          102,
+          124,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          6,
+          102,
+          124,
+          235
+        ],
+        "bbox_width_height_ratio": 0.79085,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/11": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          384,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9703,
+        "alpha_ge128_pixels": 7634,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          139,
+          121,
+          253
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          0,
+          140,
+          120,
+          251
+        ],
+        "bbox_width_height_ratio": 1.061404,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/76": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          512,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10665,
+        "alpha_ge128_pixels": 8671,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          135,
+          128,
+          254
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          5,
+          135,
+          128,
+          252
+        ],
+        "bbox_width_height_ratio": 1.07563,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/77": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          640,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 6799,
+        "alpha_ge128_pixels": 5360,
+        "alpha_nonzero_bbox_xyxy": [
+          2,
+          144,
+          123,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          2,
+          145,
+          118,
+          234
+        ],
+        "bbox_width_height_ratio": 1.09009,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/78": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          768,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 7008,
+        "alpha_ge128_pixels": 5693,
+        "alpha_nonzero_bbox_xyxy": [
+          1,
+          97,
+          124,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          4,
+          146,
+          124,
+          237
+        ],
+        "bbox_width_height_ratio": 0.778481,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/79": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          896,
+          2304,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 10308,
+        "alpha_ge128_pixels": 8348,
+        "alpha_nonzero_bbox_xyxy": [
+          0,
+          132,
+          121,
+          254
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          0,
+          132,
+          117,
+          252
+        ],
+        "bbox_width_height_ratio": 0.991803,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/8": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          0,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9893,
+        "alpha_ge128_pixels": 7822,
+        "alpha_nonzero_bbox_xyxy": [
+          5,
+          139,
+          128,
+          253
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          6,
+          139,
+          128,
+          251
+        ],
+        "bbox_width_height_ratio": 1.078947,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_bedding_01/9": {
+        "path": "Tiles/2x/furniture_bedding_01.png",
+        "blob_sha": "5d7ce948f27b4919679ab2623dbb678f7573fca1",
+        "crop_xywh": [
+          128,
+          256,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9499,
+        "alpha_ge128_pixels": 8077,
+        "alpha_nonzero_bbox_xyxy": [
+          2,
+          102,
+          123,
+          255
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          4,
+          102,
+          120,
+          234
+        ],
+        "bbox_width_height_ratio": 0.79085,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": [
+      "images/previews/RW-029/source_front.png",
+      "images/previews/RW-029/source_rear.png",
+      "images/tiles/furniture_bedding_01/10.png",
+      "images/tiles/furniture_bedding_01/11.png",
+      "images/tiles/furniture_bedding_01/76.png",
+      "images/tiles/furniture_bedding_01/77.png",
+      "images/tiles/furniture_bedding_01/78.png",
+      "images/tiles/furniture_bedding_01/79.png",
+      "images/tiles/furniture_bedding_01/8.png",
+      "images/tiles/furniture_bedding_01/9.png"
+    ]
+  },
+  "RW-144": {
+    "name": "Green Dinner Chair",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "연녹색 좌석이 있는 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "녹색 좌판의 목재 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "녹색 쿠션의 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "목제 식탁 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/58"
+          ]
+        },
+        {
+          "verbatim": "녹색 좌석의 나무 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "갈색 세로 등받이에 가느다란 살, 연녹색 좌석 쿠션",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "나무 세로 등받이와 녹색 쿠션 좌판, 다리 넷인 한 자리 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "가는 목재 세로살 등받이와 녹색 방석 좌판 및 네 다리",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "연갈색 나무 4개 다리와 세로살 등받이, 작은 쿠션",
+          "tile_keys": [
+            "furniture_seating_indoor_01/58"
+          ]
+        },
+        {
+          "verbatim": "목재 등받이와 연녹색 쿠션 좌석, 다리",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F07_F18_relationship_candidate": [
+        {
+          "verbatim": "independent_furniture",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56",
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "단일 의자",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "단일 좌석",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57"
+          ]
+        },
+        {
+          "verbatim": "방향 변형 좌석",
+          "tile_keys": [
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "목재/직물 추정",
+          "tile_keys": [
+            "furniture_seating_indoor_01/56"
+          ]
+        },
+        {
+          "verbatim": "목재·직물 추정",
+          "tile_keys": [
+            "furniture_seating_indoor_01/57",
+            "furniture_seating_indoor_01/59"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "furniture_seating_indoor_01/56",
+      "furniture_seating_indoor_01/57",
+      "furniture_seating_indoor_01/58",
+      "furniture_seating_indoor_01/59"
+    ],
+    "measurements": {
+      "furniture_seating_indoor_01/56": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          0,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4498,
+        "alpha_ge128_pixels": 3172,
+        "alpha_nonzero_bbox_xyxy": [
+          28,
+          128,
+          100,
+          243
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          35,
+          128,
+          94,
+          239
+        ],
+        "bbox_width_height_ratio": 0.626087,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/57": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          128,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4480,
+        "alpha_ge128_pixels": 3164,
+        "alpha_nonzero_bbox_xyxy": [
+          26,
+          128,
+          98,
+          243
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          31,
+          128,
+          90,
+          239
+        ],
+        "bbox_width_height_ratio": 0.626087,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/58": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          256,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4217,
+        "alpha_ge128_pixels": 2983,
+        "alpha_nonzero_bbox_xyxy": [
+          30,
+          140,
+          102,
+          242
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          34,
+          141,
+          95,
+          239
+        ],
+        "bbox_width_height_ratio": 0.705882,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "furniture_seating_indoor_01/59": {
+        "path": "Tiles/2x/furniture_seating_indoor_01.png",
+        "blob_sha": "6f29e9a82d88fdc82f76fd9b9fb1be97011b079a",
+        "crop_xywh": [
+          384,
+          1792,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 4237,
+        "alpha_ge128_pixels": 2895,
+        "alpha_nonzero_bbox_xyxy": [
+          29,
+          38,
+          101,
+          242
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          35,
+          141,
+          96,
+          238
+        ],
+        "bbox_width_height_ratio": 0.352941,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": [
+      "images/previews/RW-144/source_front.png",
+      "images/previews/RW-144/source_rear.png",
+      "images/tiles/furniture_seating_indoor_01/56.png",
+      "images/tiles/furniture_seating_indoor_01/57.png",
+      "images/tiles/furniture_seating_indoor_01/58.png",
+      "images/tiles/furniture_seating_indoor_01/59.png"
+    ]
+  },
+  "RW-386": {
+    "name": "Washing Machine",
+    "historical_field_values": {
+      "F20_identity_candidate": [
+        {
+          "verbatim": "상부 투입식 세탁기 후보",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "세탁기·세탁 설비",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "크림색 흰 세탁기 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "소형 세탁·세척기 몸체 후보",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "흰색 세탁기·건조기 형태 장치",
+          "tile_keys": [
+            "appliances_laundry_01/7"
+          ]
+        }
+      ],
+      "F06_F07_tile_role_not_physical_parts": [
+        {
+          "verbatim": "투입구·상판·측면 또는 설비 본체",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "세탁 기기 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6",
+            "appliances_laundry_01/7"
+          ]
+        },
+        {
+          "verbatim": "가정용 세탁기/가전 본체",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F11_depicted_material_candidate": [
+        {
+          "verbatim": "금속·플라스틱",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "도장 금속·합성재",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F04_F09_F14_historical_description": [
+        {
+          "verbatim": "흰 가전 상부 검정 조작판과 덮개",
+          "tile_keys": [
+            "appliances_laundry_01/5"
+          ]
+        },
+        {
+          "verbatim": "흰 직육면체 가전의 상부 뚜껑 또는 후면 조작 패널",
+          "tile_keys": [
+            "appliances_laundry_01/6",
+            "appliances_laundry_01/7"
+          ]
+        },
+        {
+          "verbatim": "하얀 사각 가전 본체 상단에 기계 뚜껑과 옆 배수 호스가 보이고 가정용 설비 옆에 배치",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "A 원본은 밝은 미색·회색의 높은 가전 직육면체로 위쪽 뚜껑이 보임",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        },
+        {
+          "verbatim": "미색의 낮은 네모 몸체, 윗판에 둥근 테두리와 한쪽 옆의 짙은 굽은 호스",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ],
+      "F15_orientation_candidate": [
+        {
+          "verbatim": "unverified",
+          "tile_keys": [
+            "appliances_laundry_01/6"
+          ]
+        }
+      ]
+    },
+    "raw_material_keys": [
+      "appliances_laundry_01/4",
+      "appliances_laundry_01/5",
+      "appliances_laundry_01/6",
+      "appliances_laundry_01/7"
+    ],
+    "measurements": {
+      "appliances_laundry_01/4": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          512,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9429,
+        "alpha_ge128_pixels": 8949,
+        "alpha_nonzero_bbox_xyxy": [
+          23,
+          119,
+          117,
+          245
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          24,
+          119,
+          116,
+          244
+        ],
+        "bbox_width_height_ratio": 0.746032,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/5": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          640,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 9415,
+        "alpha_ge128_pixels": 8922,
+        "alpha_nonzero_bbox_xyxy": [
+          9,
+          119,
+          103,
+          246
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          10,
+          119,
+          102,
+          244
+        ],
+        "bbox_width_height_ratio": 0.740157,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/6": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          768,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 8812,
+        "alpha_ge128_pixels": 8308,
+        "alpha_nonzero_bbox_xyxy": [
+          8,
+          133,
+          105,
+          249
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          12,
+          135,
+          104,
+          248
+        ],
+        "bbox_width_height_ratio": 0.836207,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      },
+      "appliances_laundry_01/7": {
+        "path": "Tiles/2x/appliances_laundry_01.png",
+        "blob_sha": "c417406ccadff231361a3a36241497c05da7835b",
+        "crop_xywh": [
+          896,
+          0,
+          128,
+          256
+        ],
+        "image_wh": [
+          128,
+          256
+        ],
+        "source_mode": "RGBA",
+        "alpha_nonzero_pixels": 8773,
+        "alpha_ge128_pixels": 8306,
+        "alpha_nonzero_bbox_xyxy": [
+          21,
+          133,
+          118,
+          249
+        ],
+        "alpha_ge128_bbox_xyxy": [
+          22,
+          135,
+          114,
+          248
+        ],
+        "bbox_width_height_ratio": 0.836207,
+        "alpha_present_in_source": true,
+        "limits": "Image projection including masks/shadows/stray pixels; not physical shape segmentation or 3D size."
+      }
+    },
+    "direct_visual": null,
+    "archive_image_refs": [
+      "images/previews/RW-386/source_front.png",
+      "images/previews/RW-386/source_rear.png",
+      "images/tiles/appliances_laundry_01/4.png",
+      "images/tiles/appliances_laundry_01/5.png",
+      "images/tiles/appliances_laundry_01/6.png",
+      "images/tiles/appliances_laundry_01/7.png"
+    ]
+  }
+}

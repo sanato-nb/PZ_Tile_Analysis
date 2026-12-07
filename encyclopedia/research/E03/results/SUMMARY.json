@@ -1,0 +1,93 @@
+{
+  "unit": "E03",
+  "status": "EVIDENCE_LINK_AND_MEASUREMENTS_PARTIAL_SEMANTIC",
+  "source_ref": "f1f8fdce9824d3634037486def88fa59943a324e",
+  "candidate_count": 2197,
+  "held_count": 34,
+  "rosewood_count": 430,
+  "D03_keys_read": 62189,
+  "distinct_candidate_and_rw_tile_keys": 8219,
+  "keys_with_D03_record": 8219,
+  "keys_with_image_measurement": 8017,
+  "nonempty_measured_keys": 8008,
+  "transparent_measured_keys": 9,
+  "source_png_sheets_measured": 159,
+  "archive_png_measured": 2740,
+  "archive_png_nonempty": 2736,
+  "counts_by_scope": {
+    "catalog": {
+      "records": 2197,
+      "F20_identity_candidate": 1459,
+      "F04_F09_F14_historical_description": 1458,
+      "F06_F07_tile_role_not_physical_parts": 1313,
+      "raw_material_attribute": 1511,
+      "any_measured_sprite": 2173,
+      "all_measured_sprites": 2173,
+      "any_nonempty_alpha": 2173,
+      "all_keys_have_history": 963,
+      "F11_depicted_material_candidate": 1105,
+      "F15_orientation_candidate": 865,
+      "F07_F18_relationship_candidate": 191
+    },
+    "held": {
+      "records": 34,
+      "raw_material_attribute": 5,
+      "any_measured_sprite": 0,
+      "all_measured_sprites": 0,
+      "any_nonempty_alpha": 0,
+      "all_keys_have_history": 0
+    },
+    "rosewood": {
+      "records": 430,
+      "F20_identity_candidate": 429,
+      "F04_F09_F14_historical_description": 429,
+      "F06_F07_tile_role_not_physical_parts": 377,
+      "F07_F18_relationship_candidate": 63,
+      "F11_depicted_material_candidate": 321,
+      "F15_orientation_candidate": 209,
+      "raw_material_attribute": 395,
+      "any_measured_sprite": 430,
+      "all_measured_sprites": 430,
+      "any_nonempty_alpha": 430,
+      "all_keys_have_history": 276,
+      "archive_image_refs": 430
+    }
+  },
+  "direct_visual_cases": 4,
+  "direct_visual_physical_parts": 16,
+  "preview_review_count": 7,
+  "exports": [
+    {
+      "file": "tile_image_measurements.jsonl.gz",
+      "rows": 8017,
+      "bytes": 223554,
+      "sha256": "a6719f983a6a4bfaf520937378abefd240a730560222573e488738aaf8d71546"
+    },
+    {
+      "file": "rosewood_image_measurements.jsonl.gz",
+      "rows": 2740,
+      "bytes": 186849,
+      "sha256": "8e97e086cfba0d9c7d83ff7de2086b116c43dbd95c15a4ce5583b32e64e25dc0"
+    },
+    {
+      "file": "furniture_form_evidence.jsonl.gz",
+      "rows": 2197,
+      "bytes": 1380264,
+      "sha256": "ec7fddf402a2eca436e0697e7bbb44f6e9df651281da8baef9113a6ec10537b8"
+    },
+    {
+      "file": "held_form_evidence.jsonl.gz",
+      "rows": 34,
+      "bytes": 3079,
+      "sha256": "c4c412e7a85d14c2f844b4a0f6be222fac0cf9c6da68139c11201d82db30b286"
+    },
+    {
+      "file": "rosewood_form_evidence.jsonl.gz",
+      "rows": 430,
+      "bytes": 374244,
+      "sha256": "ef74234492681980777335d8a29fabb4fe9953778bfe4b73fa5f36347eb7454b"
+    }
+  ],
+  "new_certifications": 0,
+  "limits": "Original image alpha measurements only; physical part geometry and part sizes not automatically segmented. Four source sheet visual cases; archive preview sheets awaiting direct review. Not all 2197 semantic descriptions adjudicated. No C04 conformance or C05 artifact import."
+}
