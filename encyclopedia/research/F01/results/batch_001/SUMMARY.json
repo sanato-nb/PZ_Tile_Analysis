@@ -1,0 +1,47 @@
+{
+  "unit": "F01",
+  "batch": "F01-001",
+  "status": "PARTIAL",
+  "observed_keys": 97,
+  "source_sheets": 3,
+  "groups": {
+    "industry_railroad_01": 23,
+    "d_plants_1": 19,
+    "fixtures_windows_curtains_01": 55
+  },
+  "placements_by_sheet": {
+    "industry_railroad_01": 175776,
+    "d_plants_1": 17772,
+    "fixtures_windows_curtains_01": 8433
+  },
+  "placements_total": 201981,
+  "prior_visual_scope": {
+    "v31_screened_thumbnail_only": 80,
+    "previous_individual_visual_review": 17
+  },
+  "before": {
+    "T02:N": 42,
+    "T05:N": 97,
+    "T06:N": 97,
+    "T07:N": 53,
+    "T08:N": 97,
+    "T10:N": 95,
+    "T02:P": 55,
+    "T07:P": 44,
+    "T10:P": 2
+  },
+  "new_partial_state_changes": {
+    "T02": 42,
+    "T05": 97,
+    "T06": 97,
+    "T07": 53,
+    "T08": 97,
+    "T10": 95
+  },
+  "original_crop_checks": 97,
+  "source_shard_records_read": 62189,
+  "remaining_P1_keys_not_in_this_batch": 15870,
+  "new_certifications": 0,
+  "output_sha256": "e0ac0aeeb8a45ed03e972e50f7714f3d0f69cbfeed2f4a350a0d21d0f301f640",
+  "limits": "Direct sheet reading of selected slots, not new image recognition for all tiles. New partial visual evidence, not semantic finalization. No automatic adjacent assembly or variant mapping. F01 remains ongoing."
+}
