@@ -1,0 +1,40 @@
+name: PZ encyclopedia D04 tile gap inventory
+on:
+  push:
+    branches: [work/pz-encyclopedia-d01-20261207]
+    paths:
+      - '.github/workflows/pz-encyclopedia-d04-gaps.yml'
+      - 'encyclopedia/research/D04/audit_tile_gaps.py'
+      - 'encyclopedia/research/D04/v31_scope_index.json'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /encyclopedia/research/D01/
+            /encyclopedia/research/D03/
+            /encyclopedia/research/D04/
+            /Tiles/**/*.png
+            /Tiles/*.png
+      - name: Audit gaps and normal-grid alpha candidates
+        run: |
+          python -m pip install Pillow
+          python encyclopedia/research/D04/audit_tile_gaps.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pz-d04-gap-inventory
+          path: encyclopedia/research/D04/results/
+      - name: Save on existing work branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add encyclopedia/research/D04/results/
+          git commit -m "D04: record tile evidence gaps and prioritized research queue"
+          git push origin HEAD:refs/heads/work/pz-encyclopedia-d01-20261207
