@@ -648,14 +648,15 @@
     "rows": 72,
     "mapped_columns": [
       "visible_features",
-      "identity_candidate"
+      "identity_candidate",
+      "object_relation"
     ],
     "semantic_rows": 72,
-    "linked_rows": 0,
+    "linked_rows": 72,
     "outside_target": 0,
-    "unresolved": 72,
+    "unresolved": 0,
     "key_modes": {
-      "unresolved": 72
+      "name_local_id": 72
     }
   },
   {
@@ -843,14 +844,15 @@
     "rows": 72,
     "mapped_columns": [
       "visual_observation",
-      "identity_candidate"
+      "identity_candidate",
+      "relationship"
     ],
     "semantic_rows": 72,
-    "linked_rows": 0,
+    "linked_rows": 72,
     "outside_target": 0,
-    "unresolved": 72,
+    "unresolved": 0,
     "key_modes": {
-      "unresolved": 72
+      "name_local_id": 72
     }
   },
   {
@@ -1036,26 +1038,31 @@
   {
     "table": "v15_full_scope",
     "rows": 5409,
-    "mapped_columns": [],
-    "semantic_rows": 0,
-    "linked_rows": 0,
+    "mapped_columns": [
+      "current_v15_candidate"
+    ],
+    "semantic_rows": 119,
+    "linked_rows": 119,
     "outside_target": 0,
     "unresolved": 0,
-    "key_modes": {}
+    "key_modes": {
+      "name_local_id": 119
+    }
   },
   {
     "table": "v15_visual_evidence",
     "rows": 119,
     "mapped_columns": [
       "visual_observation",
-      "identity_candidate"
+      "identity_candidate",
+      "relationship"
     ],
     "semantic_rows": 119,
-    "linked_rows": 0,
+    "linked_rows": 119,
     "outside_target": 0,
-    "unresolved": 119,
+    "unresolved": 0,
     "key_modes": {
-      "unresolved": 119
+      "name_local_id": 119
     }
   },
   {
@@ -1257,7 +1264,8 @@
     "rows": 58,
     "mapped_columns": [
       "visual_observation",
-      "identity_candidate"
+      "identity_candidate",
+      "relationship"
     ],
     "semantic_rows": 58,
     "linked_rows": 58,
