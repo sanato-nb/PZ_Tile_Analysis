@@ -37,7 +37,7 @@ assert len(rawslots)==62162
 assert sum(any(x["source"].startswith("tiledef/") for x in v) for v in rawslots.values())==61418
 # Only exact field names or exact versioned identity candidate columns; no generic notes promoted to facts.
 mapping={
-"T02_identity_candidate": ["identity_candidate","object_identity_candidate","visual_identity_candidate","visual_candidate","object_candidate","current_candidate","provisional_identity","candidate","revised_identity","latest_identity_candidate","latest_visual_candidate_KO","previous_candidate","prior_candidate_text","user_candidate","user_candidate_verbatim","latest_user_object_name_verbatim","latest_explicit_user_label_KO"],
+"T02_identity_candidate": ["identity_candidate","object_identity_candidate","visual_identity_candidate","visual_candidate","object_candidate","current_candidate","provisional_identity","candidate","revised_identity","latest_identity_candidate","latest_visual_candidate_KO","previous_candidate","prior_candidate_text","current_v15_candidate","user_candidate","user_candidate_verbatim","latest_user_object_name_verbatim","latest_explicit_user_label_KO"],
 "T03_category_candidate":["object_category","category","candidate_family"],
 "T05_visible_features":["observed_features","visual_features","visible_features","features","visual_observation","independent_original_A_shape","A_visible_shape_note","latest_observed_features","latest_visual_shape_KO"],
 "T06_color_description":["color","colour","colors","color_description"],
@@ -45,7 +45,7 @@ mapping={
 "T08_surface_description":["surface_description","texture_description"],
 "T09_orientation_candidate":["orientation","direction","connection_direction","user_orientation_verbatim","latest_user_orientation_verbatim"],
 "T10_part_role_candidate":["part_role","part","latest_part_role","latest_user_part_role_verbatim"],
-"T11_relationship_candidate":["multipart","object_group_id","sprite_grid_pos"],
+"T11_relationship_candidate":["multipart","object_group_id","sprite_grid_pos","relationship","object_relation"],
 "T17_user_verbatim":["user_verdict_verbatim","latest_user_choice","latest_user_notes_verbatim","latest_user_reason_verbatim"]
 }
 lookup={x:g for g,cols in mapping.items() for x in cols}
@@ -58,7 +58,7 @@ pngpaths={x["path"]:x["name"] for x in inv["png"]}; pngcount=C.Counter(x["name"]
 def getkey(r):
  direct=r.get("source_key")
  if isinstance(direct,str) and re.fullmatch(r".+/\d+",direct):return direct,"explicit_source_key"
- for f in ("tile_set_name","tileset","tile_set","tile_set_locator"):
+ for f in ("tile_set_name","tileset","tile_set","tile_set_locator","atlas_locator"):
   n=r.get(f);i=r.get("local_id")
   if not isinstance(n,str) or isinstance(i,bool) or not re.fullmatch(r"\d+",str(i)):continue
   mode="name_local_id"
@@ -83,7 +83,7 @@ for t in index:
   if key not in targets:
    stat["outside_target" if key else "unresolved"]+=1
    if key:outside[key]+=1
-   unresolved.append({"table":t["table"],"record":n,"candidate_key":key,"mode":mode,"raw_locator":{k:r[k] for k in ("source_key","tile_set_name","tile_set","tileset","tile_set_locator","local_id") if k in r}})
+   unresolved.append({"table":t["table"],"record":n,"candidate_key":key,"mode":mode,"raw_locator":{k:r[k] for k in ("source_key","tile_set_name","tile_set","tileset","tile_set_locator","atlas_locator","local_id") if k in r}})
    continue
   stat["linked_rows"]+=1;selected_records+=1
   for c,val in values:
@@ -142,7 +142,7 @@ with gzip.open(OUT/"unlinked_history_rows.jsonl.gz","wt",encoding="utf-8") as f:
  for r in unresolved:f.write(json.dumps(r,ensure_ascii=False)+"\n")
 with gzip.open(OUT/"explicit_property_disagreements.jsonl.gz","wt",encoding="utf-8") as f:
  for r in conflicts:f.write(json.dumps(r,ensure_ascii=False)+"\n")
-write(OUT/"TABLE_LINK_AUDIT.json",table_stats);write(OUT/"SOURCE_FILES.json",source_stats);write(OUT/"SHARDS.json",shards);write(OUT/"EXAMPLES.json",examples)
+write(OUT/"PROPERTY_DISAGREEMENTS_READABLE.json",conflicts);write(OUT/"TABLE_LINK_AUDIT.json",table_stats);write(OUT/"SOURCE_FILES.json",source_stats);write(OUT/"SHARDS.json",shards);write(OUT/"EXAMPLES.json",examples)
 summary={"unit":"D03","status":"PARTIAL_SYNTHESIS","source_ref":inv["source_ref"],"comparison_keys":len(keys),"source_files":len(source_stats),"b42_source_files":7,"raw_slot_rows":sum(x["slots"] for x in source_stats),"raw_property_rows":sum(x["properties"] for x in source_stats),"b42_raw_property_rows":sum(x["properties"] for x in source_stats if x["path"].startswith("tiledef/")),"historical_tables_read":len(table_stats),"historical_rows_read":sum(x["rows"] for x in table_stats),"historical_linked_semantic_rows":selected_records,"historical_value_references":field_values,"unlinked_semantic_rows":len(unresolved),"outside_target_keys":len(outside),"outside_target_examples":outside.most_common(20),"coverage":dict(coverage),"historical_field_key_counts":dict(historical_coverage),"historical_field_map_key_counts":dict(map_coverage),"historical_multiple_wordings":dict(historical_variant_keys),"b42_nonempty_property_key_counts":dict(raw_coverage),"v31_key_membership":len(v31keys),"new_certifications":0,"limits":"No visual reinspection, no engine precedence verification, no semantic conflict adjudication; all literal variants retained. v31 per-key details remain local; only membership remotely. D03 partial until human/AI substantive comparison and C05 pilot evidence linkage."}
 write(OUT/"SUMMARY.json",summary)
 print("D03 SUMMARY",json.dumps({k:v for k,v in summary.items() if k!="b42_nonempty_property_key_counts"},ensure_ascii=False),flush=True)
