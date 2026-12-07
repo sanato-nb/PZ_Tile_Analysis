@@ -1,0 +1,483 @@
+{
+  "carpentry_02/4": {
+    "b42_attributes": {
+      "T02_source_names": {
+        "CustomName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Table"
+          ]
+        ],
+        "GroupName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Medium"
+          ]
+        ]
+      },
+      "T07_raw_material": {
+        "Material": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Wood"
+          ]
+        ],
+        "Material2": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Nails"
+          ]
+        ]
+      },
+      "T09_raw_facing": {
+        "Facing": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "E"
+          ]
+        ]
+      },
+      "T15_raw_function": {
+        "container": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "desk"
+          ]
+        ],
+        "ContainerCapacity": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "7"
+          ]
+        ],
+        "Surface": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "15"
+          ]
+        ],
+        "IsMoveAble": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            ""
+          ]
+        ],
+        "IsTable": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            ""
+          ]
+        ],
+        "GenericCraftingSurface": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "true"
+          ]
+        ]
+      }
+    },
+    "historical_values": {
+      "T05_visible_features": [
+        {
+          "value": "둥근 덩이들이 두 층으로 겹침",
+          "first_ref": [
+            "v134_visual_review",
+            45,
+            "observed_features"
+          ]
+        }
+      ],
+      "T02_identity_candidate": [
+        {
+          "value": "갈색 둥근 적재물",
+          "first_ref": [
+            "v134_visual_review",
+            45,
+            "provisional_identity"
+          ]
+        }
+      ],
+      "T10_part_role_candidate": [
+        {
+          "value": "적재 물체",
+          "first_ref": [
+            "v134_visual_review",
+            45,
+            "part_role"
+          ]
+        }
+      ],
+      "T07_material_candidate": [
+        {
+          "value": "재질 미상",
+          "first_ref": [
+            "v134_visual_review",
+            45,
+            "material"
+          ]
+        }
+      ],
+      "T09_orientation_candidate": [
+        {
+          "value": "unverified",
+          "first_ref": [
+            "v134_visual_review",
+            45,
+            "orientation"
+          ]
+        }
+      ]
+    },
+    "raw_disagreement_fields": []
+  },
+  "furniture_bedding_01/8": {
+    "b42_attributes": {
+      "T02_source_names": {
+        "CustomName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Bed"
+          ]
+        ],
+        "GroupName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Blue"
+          ]
+        ]
+      },
+      "T07_raw_material": {
+        "Material": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Nails"
+          ]
+        ],
+        "Material2": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Wood"
+          ]
+        ],
+        "Material3": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Fabric"
+          ]
+        ]
+      },
+      "T09_raw_facing": {
+        "Facing": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "S"
+          ]
+        ]
+      },
+      "T11_raw_grid": {
+        "SpriteGridPos": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "0,1"
+          ]
+        ]
+      },
+      "T15_raw_function": {
+        "Surface": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "29"
+          ]
+        ],
+        "BedType": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "goodBed"
+          ]
+        ],
+        "IsMoveAble": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            ""
+          ]
+        ]
+      }
+    },
+    "historical_values": {
+      "T02_identity_candidate": [
+        {
+          "value": "침대·침구",
+          "first_ref": [
+            "v115_ai_visual_review",
+            284,
+            "identity_candidate"
+          ]
+        }
+      ],
+      "T10_part_role_candidate": [
+        {
+          "value": "매트리스·이불·베개·침대틀의 일부",
+          "first_ref": [
+            "v115_ai_visual_review",
+            284,
+            "part_role"
+          ]
+        },
+        {
+          "value": "단일 사물 또는 분리된 연결 요소",
+          "first_ref": [
+            "v94_visual_review",
+            21,
+            "part_role"
+          ]
+        }
+      ],
+      "T07_material_candidate": [
+        {
+          "value": "직물·목재",
+          "first_ref": [
+            "v115_ai_visual_review",
+            284,
+            "materials"
+          ]
+        }
+      ],
+      "T05_visible_features": [
+        {
+          "value": "원본 A에서 하늘색 쿠션과 낮은 갈색 다리가 있는 작은 침대 또는 발판이다 같은 TMX 동일 층 B 주변 5×5 배치에서 해당 사용 위치를 확인했고 C에서 단일 타일 배치를 제거했을 때 0픽셀 변화. 충분히 떨어진 별도 검증 위치(다른 TMX 또는 맨해튼 거리 5칸 이상)를 확보하지 못해 D는 독립 현장 미확보로 표기.",
+          "first_ref": [
+            "v94_visual_review",
+            21,
+            "observed_features"
+          ]
+        }
+      ]
+    },
+    "raw_disagreement_fields": []
+  },
+  "furniture_seating_indoor_01/56": {
+    "b42_attributes": {
+      "T02_source_names": {
+        "CustomName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Chair"
+          ]
+        ],
+        "GroupName": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Green Dinner"
+          ]
+        ]
+      },
+      "T07_raw_material": {
+        "Material": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Wood"
+          ]
+        ],
+        "Material2": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Screws"
+          ]
+        ],
+        "MaterialType": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "Wood"
+          ]
+        ]
+      },
+      "T09_raw_facing": {
+        "Facing": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "E"
+          ]
+        ]
+      },
+      "T15_raw_function": {
+        "Surface": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "17"
+          ]
+        ],
+        "BedType": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            "badBed"
+          ]
+        ],
+        "IsMoveAble": [
+          [
+            "tiledef/newtiledefinitions.tiles",
+            ""
+          ]
+        ]
+      }
+    },
+    "historical_values": {
+      "T02_identity_candidate": [
+        {
+          "value": "연녹색 좌석이 있는 나무 의자",
+          "first_ref": [
+            "tile_catalog",
+            1549,
+            "v36_latest_candidate"
+          ]
+        },
+        {
+          "value": "녹색 좌판의 목재 의자",
+          "first_ref": [
+            "tile_catalog",
+            1549,
+            "v46_latest_candidate"
+          ]
+        }
+      ],
+      "T05_visible_features": [
+        {
+          "value": "나무 세로 등받이와 녹색 쿠션 좌판, 다리 넷인 한 자리 의자",
+          "first_ref": [
+            "v46__v42_lineage",
+            1549,
+            "observed_features"
+          ]
+        },
+        {
+          "value": "갈색 세로 등받이에 가느다란 살, 연녹색 좌석 쿠션",
+          "first_ref": [
+            "v47__observations",
+            2244,
+            "observed_features"
+          ]
+        }
+      ],
+      "T10_part_role_candidate": [
+        {
+          "value": "단일 의자",
+          "first_ref": [
+            "v46__v42_lineage",
+            1549,
+            "part_role"
+          ]
+        }
+      ],
+      "T03_category_candidate": [
+        {
+          "value": "가구/의자",
+          "first_ref": [
+            "v46__v42_review",
+            46,
+            "object_category"
+          ]
+        }
+      ],
+      "T07_material_candidate": [
+        {
+          "value": "목재/직물 추정",
+          "first_ref": [
+            "v46__v42_review",
+            46,
+            "materials"
+          ]
+        }
+      ]
+    },
+    "raw_disagreement_fields": []
+  },
+  "walls_exterior_house_01/35": {
+    "b42_attributes": {},
+    "historical_values": {
+      "T02_identity_candidate": [
+        {
+          "value": "외벽·창/문틀 연결부",
+          "first_ref": [
+            "v115_ai_visual_review",
+            771,
+            "identity_candidate"
+          ]
+        },
+        {
+          "value": "현관 입구의 가는 기둥 또는 수직 프레임",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "identity_candidate"
+          ]
+        }
+      ],
+      "T10_part_role_candidate": [
+        {
+          "value": "외벽 코너·마감 기둥·일반 벽판",
+          "first_ref": [
+            "v115_ai_visual_review",
+            771,
+            "part_role"
+          ]
+        },
+        {
+          "value": "slender_vertical",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "part_role"
+          ]
+        }
+      ],
+      "T07_material_candidate": [
+        {
+          "value": "벽돌·목재",
+          "first_ref": [
+            "v115_ai_visual_review",
+            771,
+            "materials"
+          ]
+        },
+        {
+          "value": "밝은 도장 마감; 본체 재질 미확정",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "materials"
+          ]
+        }
+      ],
+      "T05_visible_features": [
+        {
+          "value": "매우 가늘고 옅은 회색 수직 봉, 윗단에 작은 밝은 마감",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "observed_features"
+          ]
+        }
+      ],
+      "T03_category_candidate": [
+        {
+          "value": "structure",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "object_category"
+          ]
+        }
+      ],
+      "T11_relationship_candidate": [
+        {
+          "value": "porch_post_31_45",
+          "first_ref": [
+            "v46__v37_review",
+            4426,
+            "object_group_id"
+          ]
+        }
+      ]
+    },
+    "raw_disagreement_fields": []
+  }
+}
