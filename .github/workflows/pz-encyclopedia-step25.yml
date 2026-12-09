@@ -1,0 +1,39 @@
+name: PZ encyclopedia V3.1 step 2-5
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step25-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step25.yml','scripts/import_v39_encyclopedia_step25.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/import_v39_encyclopedia_step25.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 6498af8407817c131648b3dbe6af40e68ba96e7f
+          path: furniture_v39
+          sparse-checkout: |
+            analysis/furniture_full_b42/2026-11-06/registry_map_v39/B42_FURNITURE_V39.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step24_Overlay
+          run-id: 48286207913
+          github-token: ${{ github.token }}
+          path: step24_output
+      - name: Link exact references and independently audit relations
+        run: python3 scripts/import_v39_encyclopedia_step25.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step25_Overlay
+          path: step25_output/
+          if-no-files-found: error
+          retention-days: 30
