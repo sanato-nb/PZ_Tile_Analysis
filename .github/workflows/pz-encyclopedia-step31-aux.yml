@@ -1,0 +1,39 @@
+name: PZ encyclopedia stage 3-1 auxiliary furniture omission check
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step31-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step31-aux.yml','scripts/export_step31_v258_furniture.py']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/export_step31_v258_furniture.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: f1f8fdce9824d3634037486def88fa59943a324e
+          path: aux_v258
+          sparse-checkout: |
+            scripts/restore_v257_master.py
+            scripts/restore_v258_master.py
+            analysis/current/v257/
+            analysis/current/v258/
+            analysis/furniture_b42/current/catalog.csv
+            analysis/furniture_b42/current/held_34.csv
+            analysis/furniture_b42/current/storage_tiles.csv
+            analysis/furniture_b42/current/README.md
+          sparse-checkout-cone-mode: false
+      - run: |
+          python3 aux_v258/scripts/restore_v258_master.py "$PWD/v258.sqlite"
+          python3 scripts/export_step31_v258_furniture.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Step31_v258_Furniture_Source
+          path: auxiliary_furniture/
+          if-no-files-found: error
