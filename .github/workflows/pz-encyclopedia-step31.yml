@@ -1,0 +1,49 @@
+name: PZ encyclopedia stage 3-1 source completeness audit
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step31-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step31.yml','scripts/audit_step31_source.py']
+permissions:
+  contents: read
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/audit_step31_source.py
+            scripts/restore_v255_master.py
+            analysis/current/v255/
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+            review/v255_latest_integrated_10042_2026-10-30/MASTER_ALL_10042_LATEST_PREFERRED.csv
+            review/v238_integrated_master_2026-10-29/MASTER_NEW_A_BC_ALL_4633_WITH_MANUAL.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 6498af8407817c131648b3dbe6af40e68ba96e7f
+          path: furniture_v39
+          sparse-checkout: |
+            analysis/furniture_full_b42/2026-11-06/registry_map_v39/B42_FURNITURE_V39.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: f1f8fdce9824d3634037486def88fa59943a324e
+          path: aux_v258
+          sparse-checkout: |
+            scripts/restore_v257_master.py
+            scripts/restore_v258_master.py
+            analysis/current/v257/
+            analysis/current/v258/
+          sparse-checkout-cone-mode: false
+      - name: Restore and hash pinned original source tables
+        run: |
+          python3 scripts/restore_v255_master.py "$PWD/v255.sqlite"
+          python3 aux_v258/scripts/restore_v258_master.py "$PWD/v258.sqlite"
+          python3 scripts/audit_step31_source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_Step31_Source_Audit
+          path: source_audit31.json
+          if-no-files-found: error
