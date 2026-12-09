@@ -1,0 +1,55 @@
+name: PZ encyclopedia V3.1 step 2-6
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step26-20261209']
+    paths:
+      - 'scripts/pz_step26/**'
+      - '.github/workflows/pz-encyclopedia-step26.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/pz_step26
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step25_Overlay
+          run-id: 48290909840
+          github-token: ${{ github.token }}
+          path: step25
+      - name: Obtain pinned original databases and repository atlases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p input assets-empty empty-framework
+          curl -fsSL --retry 4 https://raw.githubusercontent.com/sanato-nb/PZ_Tile_Analysis/b595589c366eb4d94829106e9f8a05c0046e8ae4/analysis/current/v259/PZ_v259_full_SQLite.zip -o input/v259.zip
+          curl -fsSL --retry 4 https://raw.githubusercontent.com/sanato-nb/PZ_Tile_Analysis/6498af8407817c131648b3dbe6af40e68ba96e7f/analysis/furniture_full_b42/2026-11-06/registry_map_v39/B42_FURNITURE_V39.zip -o input/v39.zip
+          unzip -q input/v259.zip -d input
+          unzip -q input/v39.zip -d input
+          gh api 'repos/sanato-nb/PZ_Tile_Analysis/git/trees/4b24399011335591bd3e9c5a5efa825441e5f678?recursive=1' > input/tiles-tree.json
+          python scripts/pz_step26/fetch_repository_atlases.py input/tiles-tree.json input/git
+      - name: Link and verify public repository inputs
+        run: |
+          set -euo pipefail
+          python -m pip install 'Pillow==12.1.1'
+          python scripts/pz_step26/link_images.py --base step25 --v259 input/PZ_v259_all_png_tile_definitions.sqlite --v39 input/B42_FURNITURE_V39.sqlite --tiles-tree input/tiles-tree.json --atlas-root assets-empty --git-atlases input/git --framework empty-framework --output audit --assets private-assets
+          python scripts/pz_step26/validate_images.py --base step25 --output audit --assets private-assets --v259 input/PZ_v259_all_png_tile_definitions.sqlite --tiles-tree input/tiles-tree.json
+          python -c 'import json; c=json.load(open("audit/STEP_2_6_TILE_IMAGE_COVERAGE.json")); assert c["available_rows"]==47100 and c["verified_atlases"]==406'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step26_Public_Input_Audit
+          path: |
+            audit/STEP_2_6_REPORT.json
+            audit/STEP_2_6_VALIDATION_REPORT.json
+          if-no-files-found: error
+          retention-days: 30
