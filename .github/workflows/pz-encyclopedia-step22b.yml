@@ -1,0 +1,36 @@
+name: PZ encyclopedia V3.1 step 2-2-B
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step22-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step22b.yml','scripts/import_v255_encyclopedia_step22b.py']
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/import_v259_encyclopedia_step21.py
+            scripts/import_v255_encyclopedia_step22.py
+            scripts/import_v255_encyclopedia_step22b.py
+            scripts/restore_v255_master.py
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+            analysis/current/v255/
+            review/v255_latest_integrated_10042_2026-10-30/
+            review/v238_integrated_master_2026-10-29/MASTER_NEW_A_BC_ALL_4633_WITH_MANUAL.csv
+          sparse-checkout-cone-mode: false
+      - name: Restore and verify 2-1
+        run: python3 scripts/import_v259_encyclopedia_step21.py
+      - name: Restore and verify 2-2-A
+        run: python3 scripts/import_v255_encyclopedia_step22.py > step22a.log
+      - name: Import and independently compare historical details
+        run: python3 scripts/import_v255_encyclopedia_step22b.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step22B_Overlay
+          path: step22b_output/
+          if-no-files-found: error
+          retention-days: 30
