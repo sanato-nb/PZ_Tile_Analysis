@@ -1,0 +1,27 @@
+name: PZ encyclopedia V3.1 step 2-1
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step21-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step21.yml','scripts/import_v259_encyclopedia_step21.py']
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/import_v259_encyclopedia_step21.py
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+            review/v255_latest_integrated_10042_2026-10-30/MASTER_ALL_10042_LATEST_PREFERRED.csv
+          sparse-checkout-cone-mode: false
+      - name: Import and exact comparison
+        run: python3 scripts/import_v259_encyclopedia_step21.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step21_Overlay
+          path: step21_output/
+          if-no-files-found: error
+          retention-days: 30
