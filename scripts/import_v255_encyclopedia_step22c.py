@@ -72,7 +72,9 @@ def main():
     # Explicit derived conflict view compared with physical v47 conflict table, kept as a ledger.
     conflicts=[r for _,r in rows(h,"candidate_conflicts")]
     physical=[r for _,r in rows(h,"v47__conflicts")]
-    assert collections.Counter(j(r) for r in conflicts)==collections.Counter(j(r) for r in physical)
+    # The derived view renames v36_candidate and v46_candidate.
+    projected=[{"tile_set_locator":r["tile_set_locator"],"local_id":r["local_id"],"v36_latest_candidate":r["v36_candidate"],"v46_latest_candidate":r["v46_candidate"]} for r in physical]
+    assert collections.Counter(j(r) for r in conflicts)==collections.Counter(j(r) for r in projected)
     (OUT/"historical_candidate_conflicts.json").write_text(json.dumps(conflicts,ensure_ascii=False,indent=2)+"\n")
     # Only v258's v257 raw properties absent from v259 canonical values are supplementary.
     # v258 furniture tables are explicitly reserved for 2-3/2-4/2-5.
