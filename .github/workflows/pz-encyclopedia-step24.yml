@@ -1,0 +1,71 @@
+name: PZ encyclopedia V3.1 step 2-4
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step24-20261209']
+    paths:
+      - '.github/workflows/pz-encyclopedia-step24.yml'
+      - 'scripts/pz_encyclopedia_step24/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  import-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/pz_encyclopedia_step24
+      - uses: actions/download-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step23_Overlay
+          run-id: 48280869831
+          github-token: ${{ github.token }}
+          path: step23_input
+      - name: Fetch fixed source ZIP and research references
+        run: |
+          set -euo pipefail
+          mkdir -p step24_input/refs
+          python3 - <<'PY'
+          import sys
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from urllib.request import urlretrieve
+          from zipfile import ZipFile
+
+          sys.path.insert(0, 'scripts/pz_encyclopedia_step24')
+          from step24_common import PACK, REPO, REV, ROOT, ZIP_SHA, references, require, sha
+
+          source_url = f'https://raw.githubusercontent.com/{REPO}/{REV}'
+          root = Path('step24_input')
+          archive = root / 'v39.zip'
+          urlretrieve(f'{source_url}/{PACK}', archive)
+          require(sha(archive) == ZIP_SHA, 'v39 ZIP SHA-256')
+          with ZipFile(archive) as z:
+              require(z.testzip() is None and z.namelist() == ['B42_FURNITURE_V39.sqlite'], 'v39 ZIP contents')
+              z.extractall(root)
+
+          def get(path):
+              target = root / 'refs' / path
+              target.parent.mkdir(parents=True, exist_ok=True)
+              urlretrieve(f'{source_url}/{ROOT}/{path}', target)
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(get, references()))
+          PY
+      - name: Import and independently audit the output database
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          set -euo pipefail
+          code=scripts/pz_encyclopedia_step24
+          raw=step24_input/B42_FURNITURE_V39.sqlite
+          python3 "$code/import_v39_encyclopedia_step24.py" --raw "$raw" --base step23_input --refs step24_input/refs --out step24_output
+          python3 "$code/validate_v39_encyclopedia_step24.py" --raw "$raw" --base step23_input --out step24_output
+          sha256sum step24_output/data/encyclopedia.sqlite
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step24_Overlay
+          path: step24_output/
+          if-no-files-found: error
+          retention-days: 30
