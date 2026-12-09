@@ -21,6 +21,7 @@ def find_entries(db):
         'assembled_evidence': db.execute("""SELECT entry_id FROM images WHERE original_path LIKE '%/assemblies/%'
             GROUP BY entry_id HAVING count(DISTINCT facing)>=2 LIMIT 1""").fetchone()[0],
         'v31_sheet': db.execute("SELECT entry_id FROM images WHERE original_path LIKE 'v31/contact_sheets/%' LIMIT 1").fetchone()[0],
+        'user_review_evidence': db.execute("SELECT entry_id FROM images WHERE label LIKE '%v255 사용자 판정 참조%' LIMIT 1").fetchone()[0],
     }
 
 def main():
@@ -53,8 +54,10 @@ def main():
                         page.get_by_text('투명 셀 · 원본 PNG 확보',exact=True).first.wait_for()
                     elif case=='v31_sheet':
                         page.locator('img.historical-image[alt^="v31 접촉 시트"]').first.wait_for()
+                    elif case=='user_review_evidence':
+                        page.locator('img.historical-image[alt*="v255 사용자 판정 참조"]').first.wait_for()
                     elif case=='assembled_evidence':
-                        page.wait_for_function("document.querySelectorAll('img.historical-image[alt^=\"기존 조립 관찰\"]').length >= 2")
+                        page.locator('img.historical-image[alt^="기존 조립 관찰"]').nth(1).wait_for()
                     elif case=='multidirectional_furniture':
                         page.locator('#detail .image-list canvas').first.wait_for()
                         assert len({caption.split(' · ')[-3] for caption in

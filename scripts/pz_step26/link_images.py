@@ -146,6 +146,7 @@ def link_tiles(args, src, db, assets, blobs, inventory, manifest, missing, confl
             conflicts.append({'kind':'duplicate_drive_path','original_path':original,
                               'drive_file_ids':[r['id'] for r in origins[original]]})
         selected = None
+        verified_copies = []
         for path, provider, source_locator, source_size in actuals:
             if provider == 'github' and selected:
                 continue
@@ -170,6 +171,7 @@ def link_tiles(args, src, db, assets, blobs, inventory, manifest, missing, confl
                 if selected and selected[2]['sha256'] != row['sha256']:
                     raise ValueError('conflicting_verified_candidates')
                 row['status'] = 'verified_pinned_git_blob'
+                verified_copies.append(row)
                 if not selected:
                     selected = (path, data, row)
             except (OSError, ValueError) as error:
@@ -183,7 +185,9 @@ def link_tiles(args, src, db, assets, blobs, inventory, manifest, missing, confl
             asset = add_asset(assets, data, 'atlas', manifest, {'kind':'v259_atlas','original_path':original},
                               {k:row[k] for k in ('width','height','mode','format','alpha')})
             live[original] = asset
-            row['asset_path'] = asset
+            for copy in verified_copies:
+                copy['asset_path'] = asset
+            counts['verified_source_file_copies'] += len(verified_copies)
             counts['verified_atlases'] += 1
             counts['atlas_bytes'] += len(data)
             with Image.open(path) as im:
@@ -334,6 +338,10 @@ def link_visual(args, db, assets, inventory, manifest, missing, conflicts, candi
             row['linked_entries'] += 1
             counts['entry_references'] += 1
             counts['references_'+item['category']] += 1
+            if link['scope'].startswith('v255 사용자 판정 참조'):
+                counts['v255_user_references'] += 1
+            if link['scope'].startswith('v255 기존 맵 장면 참조'):
+                counts['v255_other_references'] += 1
             if key[0]=='furniture':
                 candidates[key[1]]['available_visual_count'] += 1
         counts['files_with_entry_references' if row['linked_entries'] else 'gallery_only_files'] += 1

@@ -70,6 +70,7 @@ def verify(args, old, new, v259):
     atlas_paths = json.loads((args.output/'STEP_2_6_ATLAS_PATHS.json').read_text())
     atlas_counts = Counter()
     attached = 0
+    source_slots = set(v259.execute('SELECT DISTINCT name,local_id FROM source_slots'))
     for original,w,h,cw,ch in v259.execute('SELECT png_path,width,height,cell_width,cell_height FROM image_atlases'):
         asset = atlas_paths[original]
         alpha = None
@@ -106,6 +107,7 @@ def verify(args, old, new, v259):
                 fail_unless(local is None,f'Unverified cell claims a Local ID: {original} #{grid}')
                 atlas_counts['unmapped_local_id'] += 1
                 continue
+            fail_unless((tileset,local) in source_slots,f'Local ID absent from source_slots: {tileset}/{local}')
             tile, asset_path, saved, sx,sy,sw,sh = existing.pop(f'v259 original grid {grid}')
             fail_unless((tile,sx,sy,sw,sh)==(f'{tileset}/{local}',x,y,cw,ch),
                         f'Local ID or rectangle differs: {original} #{grid}')
@@ -142,6 +144,28 @@ def verify(args, old, new, v259):
                         'A displayed image rectangle is out of bounds')
     visuals = list(new.execute("""SELECT i.asset_path,s.sha256,v.locator FROM images i
         JOIN evidence v ON i.evidence_id=v.id JOIN sources s ON s.id=v.source_id WHERE v.id>?""",(relation_max,)))
+    if args.visual_plan:
+        plan=json.loads(args.visual_plan.read_text(encoding='utf-8'))
+        expected_visual = {}
+        inventory = {r['original_path']:r for r in json.loads(
+            (args.output/'STEP_2_6_IMAGE_INVENTORY.json').read_text(encoding='utf-8')) if r['kind']=='visual_evidence'}
+        for item in plan:
+            origin=item['original_path']
+            row=inventory[origin]
+            if row['status']!='verified':
+                continue
+            expected_visual[origin]=(row['asset_path'],row['sha256'])
+            source=args.visual_plan.parent/item['input_path']
+            fail_unless(sha(source)==row['sha256'],f'Historical image differs from input: {origin}')
+            if item.get('expected_sha256'):
+                fail_unless(item['expected_sha256']==row['sha256'],f'Historical SHA mismatch: {origin}')
+            if item.get('git_blob'):
+                data=source.read_bytes()
+                fail_unless(sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()==item['git_blob'],
+                            f'Historical Git blob mismatch: {origin}')
+        for original,asset,checksum in new.execute('''SELECT DISTINCT i.original_path,i.asset_path,s.sha256
+            FROM images i JOIN evidence v ON i.evidence_id=v.id JOIN sources s ON s.id=v.source_id WHERE v.id>?''',(relation_max,)):
+            fail_unless(expected_visual.get(original)==(asset,checksum),f'Unplanned historical image: {original}')
     for p,expected_sha,locator in visuals:
         fail_unless(expected_sha==by_path[p.casefold()]['sha256'] and
                     json.loads(locator)['scope'], 'Missing visual scope or checksum mismatch')
@@ -156,6 +180,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('base','output','assets','v259','tiles-tree'):
         p.add_argument('--'+name,type=Path,required=True)
+    p.add_argument('--visual-plan',type=Path)
     a=p.parse_args()
     with closing(connect(a.base/'data/encyclopedia.sqlite')) as old, closing(connect(a.output/'data/encyclopedia.sqlite')) as new, closing(connect(a.v259)) as src:
         result=verify(a,old,new,src)

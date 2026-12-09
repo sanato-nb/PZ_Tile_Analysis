@@ -91,11 +91,17 @@ def followups(root):
 
 def git_images(root, trees, v39):
     items = {}
+    master = next((root/'git/review').glob('v255_*/MASTER_ALL_*.csv'),None)
+    user = next((root/'git/review').glob('v255_*/USER68_*.csv'),None)
+    master_rows = list(records(master)) if master else []
+    user_rows = {r['source_key']:r for r in records(user)} if user else {}
+    explicit = {r['latest_evidence_BC_path'] for r in master_rows if r['latest_evidence_BC_path']}
     for prefix,tree,ref,wanted in trees:
         assert not tree['truncated']
         for row in tree['tree']:
             path = row['path']
-            if not path.startswith(wanted) or Path(path).suffix.lower() not in ('.png','.jpg','.jpeg','.webp'):
+            if ((not path.startswith(wanted) and prefix+'/'+path not in explicit)
+                    or Path(path).suffix.lower() not in ('.png','.jpg','.jpeg','.webp')):
                 continue
             origin = prefix+'/'+path
             directory = path.split('/')[2] if prefix=='analysis' else path.split('/')[0]
@@ -174,6 +180,20 @@ def git_images(root, trees, v39):
             if item:
                 add_link(item,'tile',row['source_key'],'기존 가림 진단 장면 · 보류 기록',
                          {'table':path.name,'record':row})
+    for row in master_rows:
+        path = row['latest_evidence_BC_path']
+        if not path:
+            continue
+        key = row['source_key']
+        if path not in items:
+            # This is a documented reference. Retain it even if the asset is inaccessible.
+            items[path] = new_item(Path('git')/path,path,'v255','tile_git_history',
+                                   'v255 기존 시각 자료',repository=REPO,reference=master.name)
+        if key in user_rows:
+            assert user_rows[key]['latest_evidence_BC_path'] == path
+        scope = 'v255 사용자 판정 참조 · 원래 판정 유지' if key in user_rows else 'v255 기존 맵 장면 참조 · 원래 판정 유지'
+        locator = {'table':user.name if key in user_rows else master.name,'record':user_rows.get(key,row)}
+        add_link(items[path],'tile',key,scope,locator)
     return items
 
 def main():

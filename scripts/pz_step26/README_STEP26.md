@@ -3,11 +3,11 @@
 ## Windows에서 열기
 
 1. `PZ_Encyclopedia_V3_1_Step26_Overlay.zip`을 새 폴더에 풉니다. `app.py`와 `data/encyclopedia.sqlite`가 같은 백과사전 폴더 아래에 있어야 합니다.
-2. 타일 원본과 시각 연구 자료 ZIP을 각각 같은 폴더에 풉니다. 두 ZIP의 최상위 `assets` 폴더가 합쳐져야 합니다. 최종 위치는 `assets/step26/atlas/`와 `assets/step26/visual/`입니다.
+2. `PZ_Encyclopedia_V3_1_Step26_Visual_Evidence.zip`을 같은 폴더에 풉니다. 원본 아틀라스 ZIP을 가지고 있다면 같은 위치에 풉니다. 아틀라스 ZIP 없이 설치할 때는 해당 폴더에서 `python install_step26_atlases.py`를 실행합니다. 설치기는 기존 GitHub 원본 커밋에서 PNG를 받아 SHA-256을 검사합니다. 최종 위치는 `assets/step26/atlas/`와 `assets/step26/visual/`입니다.
 3. Windows에서 `시작.bat`을 실행합니다. Python 3.10 이상에서 `python app.py`로도 열 수 있습니다.
 4. 타일이나 가구를 검색하면 상세 화면의 이미지 패널에 원본 셀과 기존 이미지가 표시됩니다. 왼쪽의 **기존 시각 연구 자료**에서 접촉 시트, 방향·조립 비교, 맵 장면과 경고 자료를 찾아볼 수 있습니다.
 
-로컬과 개인 자료 설치용입니다. 설치 후 열람에는 인터넷 연결과 Pillow가 필요하지 않습니다. 위키 이미지 URL은 출처 레코드에 남아 있으며 로컬 패키지에 내려받은 것으로 집계하지 않습니다.
+로컬과 개인 자료 설치용입니다. 아틀라스 ZIP을 검사하며 설치하려면 `python install_step26_atlases.py --source-zip PZ_Encyclopedia_V3_1_Step26_Image_Assets.zip`를 사용합니다. 설치 확인 명령은 `python install_step26_atlases.py --verify-only`입니다. 설치 후 열람에는 인터넷 연결과 Pillow가 필요하지 않습니다. 위키 이미지 URL은 출처 레코드에 남아 있으며 로컬 패키지에 내려받은 것으로 집계하지 않습니다.
 
 ## 수록 기준
 
