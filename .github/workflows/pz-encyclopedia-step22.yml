@@ -1,0 +1,32 @@
+name: PZ encyclopedia V3.1 step 2-2
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step22-20261209']
+    paths: ['.github/workflows/pz-encyclopedia-step22.yml','scripts/import_v255_encyclopedia_step22.py']
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/import_v259_encyclopedia_step21.py
+            scripts/import_v255_encyclopedia_step22.py
+            scripts/restore_v255_master.py
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+            analysis/current/v255/
+            review/v255_latest_integrated_10042_2026-10-30/
+          sparse-checkout-cone-mode: false
+      - name: Reproduce verified baseline
+        run: python3 scripts/import_v259_encyclopedia_step21.py
+      - name: Import research master and inventory physical source
+        run: python3 scripts/import_v255_encyclopedia_step22.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Encyclopedia_V3_1_Step22_Master_Overlay
+          path: step22_output/
+          if-no-files-found: error
+          retention-days: 30
