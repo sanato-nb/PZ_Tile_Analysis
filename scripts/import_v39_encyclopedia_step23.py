@@ -83,7 +83,7 @@ def main():
     def insert(e,k,t,r):
         loc=j({"table":t,"entry_id":k,"key":{x:r[x] for x in ("entry_id","wiki_id","group_id","source_group_id","source_key","part_index","attribute") if x in r}})
         basis="original" if t in ("wiki_furniture","furniture_tile","wiki_image_tile","furniture_source_conflict") else "not_recorded"
-        ev=db.execute("insert into evidence(entry_id,source_id,locator,note,basis) values(?,?,?,?,?,?)",(e,sources[t],loc,"Existing v39 source record; grouping and identity are not game-certified.",basis)).lastrowid
+        ev=db.execute("insert into evidence(entry_id,source_id,locator,note,basis) values(?,?,?,?,?)",(e,sources[t],loc,"Existing v39 source record; grouping and identity are not game-certified.",basis)).lastrowid
         val=j(r)
         db.execute("insert into facts(entry_id,section,field,value_json,state,evidence_id) values(?,'original',?,?,?,?)",(e,"v39."+t,val,"conflict" if t=="furniture_source_conflict" else "known",ev))
         expected[(k,t,val)]+=1;fact_counts[t]+=1
