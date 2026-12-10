@@ -1,0 +1,33 @@
+name: PZ encyclopedia 3-3 pinned atlas pixel audit
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step33-20261210']
+    paths: ['.github/workflows/pz-encyclopedia-step33.yml','scripts/audit_step33_atlases.py']
+permissions:
+  contents: read
+jobs:
+  pixels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/audit_step33_atlases.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b595589c366eb4d94829106e9f8a05c0046e8ae4
+          path: original
+          sparse-checkout: |
+            Tiles/
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+          sparse-checkout-cone-mode: false
+      - run: |
+          python -m pip install Pillow
+          python scripts/audit_step33_atlases.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Step33_Original_Atlas_Audit
+          path: STEP_3_3_ORIGINAL_ATLAS_AUDIT.json
+          if-no-files-found: error
