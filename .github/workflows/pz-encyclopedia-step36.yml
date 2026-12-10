@@ -1,0 +1,40 @@
+name: PZ encyclopedia 3-6 Windows atlas installation audit
+on:
+  push:
+    branches: ['work/pz-encyclopedia-v31-step36-20261210']
+    paths: ['.github/workflows/pz-encyclopedia-step36.yml','scripts/audit_step36_windows_atlases.py']
+permissions:
+  contents: read
+jobs:
+  windows-atlas:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/audit_step36_windows_atlases.py
+            scripts/audit_step33_atlases.py
+            scripts/pz_step26/install_step26_atlases.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b595589c366eb4d94829106e9f8a05c0046e8ae4
+          path: original
+          sparse-checkout: |
+            Tiles/
+            analysis/current/v259/PZ_v259_full_SQLite.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - run: python scripts/audit_step33_atlases.py
+      - run: python scripts/audit_step36_windows_atlases.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PZ_Step36_Windows_Atlas_Audit
+          path: STEP_3_6_WINDOWS_ATLAS_REPORT.json
+          if-no-files-found: error
