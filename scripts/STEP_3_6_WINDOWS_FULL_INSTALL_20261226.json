@@ -1,0 +1,60 @@
+{
+  "stage": "3-4/3-6",
+  "date": "2026-12-26",
+  "status": "WINDOWS_FULL_INSTALL_VERIFIED_DIRECT_BROWSER_FINAL_AUDIT_PENDING",
+  "recovered_candidate": {
+    "sha256": "df67cf3eeebbf0167ec9c2088a1729cc2970136fe073260fa991be04e0fe0754",
+    "sqlite_sha256": "f56d4f04c50e056e6c71e3a1404b7fcb73137fa3c88f1bc9807ad4d30e6804cf",
+    "original_final_sqlite_sha256": "91c673cb796cd07e664fe70e53d0ff163b429bfc7d2ec8d00b80e8baf9c5c71a",
+    "original_final_byte_equal": false,
+    "recovery_manifest_files_verified": 185,
+    "manifest_mismatches": 0
+  },
+  "user_provided_windows_install_report": {
+    "database_ok": true,
+    "integrity": "ok",
+    "schema_version": 2,
+    "counts": {
+      "entries": 63649,
+      "facts": 1768696,
+      "evidence": 861525,
+      "sources": 1255,
+      "relations": 14195,
+      "images": 89005,
+      "aliases": 0
+    },
+    "total_rows": 2798325,
+    "image_references_checked": 89005,
+    "bad_references": 0,
+    "foreign_key_violations": 0,
+    "verified_assets": {
+      "atlas": 406,
+      "visual": 1174
+    },
+    "missing_assets": 0,
+    "corrupt_assets": 0,
+    "fully_installed": true
+  },
+  "observed_user_screenshots": {
+    "windows_viewer_started": true,
+    "visible_total": 63649,
+    "chair_query_results": 459,
+    "furniture_detail_opened": true,
+    "direction_images_visible": true,
+    "scope": "Screenshots predate the final complete image install report; not evidence of full browser coverage."
+  },
+  "remaining": [
+    "Execute final_windows_audit.py against the user's complete Windows installation and return FINAL_CHECK_RESULT.json",
+    "Record actual direct browser test outcome and finalize 3-4/3-6",
+    "Original final SQLite unavailable for direct comparison; retain limitation"
+  ],
+  "audit_patch": {
+    "sha256": "08d23e04162ff91fe225e5ddfe671008cb700da0c7c17872888bdd537b756370",
+    "local_python_compile": "PASS",
+    "local_incomplete_install_rejection": "PASS",
+    "full_direct_browser_test": "NOT_RUN"
+  },
+  "completed_stages": 19,
+  "total_stages": 21,
+  "scope": "Only audit metadata; no database, PNG, user screenshots, personal paths, or main branch changes."
+}
