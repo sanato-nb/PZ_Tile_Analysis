@@ -1,0 +1,49 @@
+{
+  "stage": "3-4/3-6",
+  "date": "2026-12-26",
+  "status": "WINDOWS_DIRECT_BROWSER_FUNCTIONAL_CHECKS_PASSED_FINAL_NETWORK_ASSERTION_FAILED",
+  "sqlite_sha256": "f56d4f04c50e056e6c71e3a1404b7fcb73137fa3c88f1bc9807ad4d30e6804cf",
+  "direct_windows_browser": "chrome",
+  "verified_http_assets": 1580,
+  "http_asset_errors": 0,
+  "checks_passed": 17,
+  "checks": [
+    "installed_db_and_1580_asset_hashes",
+    "all_1580_real_http_asset_bytes",
+    "direct_browser_and_counts",
+    "chair_search_459",
+    "furniture_list_pagination",
+    "category_toc",
+    "scope_filter",
+    "furniture_all_direction_and_historical_images",
+    "dense_facts_next_page",
+    "dense_evidence_last_page",
+    "bidirectional_relation",
+    "back_to_search",
+    "original_cell_alpha_0",
+    "original_cell_alpha_1",
+    "held_filter_and_korean",
+    "english_search",
+    "visual_gallery_and_actual_image_open"
+  ],
+  "page_errors": 0,
+  "http_browser_errors": 0,
+  "failed_requests": {
+    "count": 3,
+    "reason": "net::ERR_ABORTED",
+    "endpoint": "/api/entries",
+    "sample_keys": [
+      "advertising_01/46",
+      "advertising_01/0"
+    ]
+  },
+  "diagnosis": "Likely overlapping list navigation in the audit harness; not proven. No failed image responses. Final network assertion and post-test DB hash assertion did not pass/run respectively.",
+  "v2_patch": {
+    "sha256": "17300ad7872dd6ca0aa06bc5c2732484ca668899df3272e62c9a79d363fcdb43",
+    "change": "Wait for each list API response body and in-flight requests before advancing. Retain strict failed-request assertion.",
+    "syntax": "PASS",
+    "windows_retest": "PENDING"
+  },
+  "completed_stages": 19,
+  "total_stages": 21
+}
