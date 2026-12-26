@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-26",
+  "scope": "Recovered V3.1 personal encyclopedia candidate; functional completion under the existing 21-stage plan",
+  "status": "PASS_WINDOWS_FULL_INSTALL_AND_DIRECT_BROWSER_FINALIZED",
+  "stages": {
+    "stage_1": {
+      "done": 8,
+      "total": 8
+    },
+    "stage_2": {
+      "done": 7,
+      "total": 7
+    },
+    "stage_3": {
+      "done": 6,
+      "total": 6
+    },
+    "completed": 21,
+    "total": 21
+  },
+  "candidate_zip_sha256": "df67cf3eeebbf0167ec9c2088a1729cc2970136fe073260fa991be04e0fe0754",
+  "sqlite_sha256": "f56d4f04c50e056e6c71e3a1404b7fcb73137fa3c88f1bc9807ad4d30e6804cf",
+  "user_report_sha256": "9fc3016e101724b35f23d3c34649b68db22127c55c634043cfb62accf372f669",
+  "audit_version": 2,
+  "platform": "win32",
+  "browser": "chrome",
+  "browser_mode": "direct_loopback_http",
+  "duration_seconds": 57.04,
+  "checks_passed": 19,
+  "checks_failed": 0,
+  "checks": [
+    "installed_db_and_1580_asset_hashes",
+    "all_1580_real_http_asset_bytes",
+    "direct_browser_and_counts",
+    "chair_search_459",
+    "furniture_list_pagination",
+    "category_toc",
+    "scope_filter",
+    "furniture_all_direction_and_historical_images",
+    "dense_facts_next_page",
+    "dense_evidence_last_page",
+    "bidirectional_relation",
+    "back_to_search",
+    "original_cell_alpha_0",
+    "original_cell_alpha_1",
+    "held_filter_and_korean",
+    "english_search",
+    "visual_gallery_and_actual_image_open",
+    "no_browser_page_or_network_errors",
+    "db_hash_unchanged"
+  ],
+  "database": {
+    "total_rows": 2798325,
+    "counts": {
+      "entries": 63649,
+      "facts": 1768696,
+      "evidence": 861525,
+      "sources": 1255,
+      "relations": 14195,
+      "images": 89005,
+      "aliases": 0
+    },
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "schema_version": 2,
+    "hash_unchanged": true,
+    "local_recovered_hash_matches_user_report": true
+  },
+  "assets": {
+    "verified_atlas": 406,
+    "verified_visual": 1174,
+    "verified_actual_http": 1580,
+    "missing": 0,
+    "corrupt": 0,
+    "bad_references": 0
+  },
+  "errors": {
+    "page": 0,
+    "requests": 0,
+    "http_browser": 0,
+    "http_assets": 0
+  },
+  "first_attempt": "17 checks passed; three request cancellations. V2 waits for actual requests to complete; no error exclusions added.",
+  "known_research_exceptions": {
+    "original_cells_unconfirmed": 696,
+    "tiles_without_original_cells": 14382,
+    "furniture_without_source_tile_relation": 11,
+    "furniture_without_local_images": 35,
+    "unmatched_historical_visual_records": 218
+  },
+  "limitations": [
+    "Original pre-recovery final SQLite SHA-256 91c673cb796cd07e664fe70e53d0ff163b429bfc7d2ec8d00b80e8baf9c5c71a is not byte-identical. Original final DB not available for complete direct row comparison. Existing Step26 records preserved; recovery replays prior data and counts match.",
+    "Existing research pending states and unlinked items retained; no new game identity or behavior certifications.",
+    "Completion applies to this recovered personal V3.1 package and verified Windows environment, not broader research completion or public release.",
+    "No merging into main or repository cleanup performed in this final audit."
+  ],
+  "next": "Optional navigation usability improvements and separate repository organization; preserve original research."
+}
